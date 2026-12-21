@@ -1,0 +1,339 @@
+{
+ "program": "auditor",
+ "status": "ok",
+ "args": {
+  "any_interface": false,
+  "blocks_per_p": 4,
+  "challenges_per_block": 100,
+  "connect_timeout_s": 300.0,
+  "fanout": 8,
+  "gap_ms": 50.0,
+  "hello_timeout_s": 300.0,
+  "line_bytes": 64,
+  "nonce_seed": 136593,
+  "p_grid": [
+   "0",
+   "0.001",
+   "0.003",
+   "0.01",
+   "0.03",
+   "0.1",
+   "0.2",
+   "0.3",
+   "0.5",
+   "0.9"
+  ],
+  "ping_gap_ms": 10.0,
+  "ping_sizes": [
+   16,
+   32
+  ],
+  "pings": 500,
+  "pings_after": 0,
+  "reply_timeout_s": 10.0,
+  "schedule_seed": 8,
+  "spin": true,
+  "tag": "b64-nu8-spin"
+ },
+ "checks": {
+  "every_block_done": true,
+  "every_challenge_answered": true,
+  "every_ping_answered": true
+ },
+ "checks_ok": true,
+ "checks_status": "passed",
+ "session": "73fb329585c581af",
+ "spin": true,
+ "schedule": [
+  {
+   "block": 0,
+   "p": "0",
+   "repeat": 1
+  },
+  {
+   "block": 1,
+   "p": "0.003",
+   "repeat": 1
+  },
+  {
+   "block": 2,
+   "p": "0.003",
+   "repeat": 2
+  },
+  {
+   "block": 3,
+   "p": "0.3",
+   "repeat": 1
+  },
+  {
+   "block": 4,
+   "p": "0.01",
+   "repeat": 1
+  },
+  {
+   "block": 5,
+   "p": "0.5",
+   "repeat": 1
+  },
+  {
+   "block": 6,
+   "p": "0.1",
+   "repeat": 2
+  },
+  {
+   "block": 7,
+   "p": "0.001",
+   "repeat": 3
+  },
+  {
+   "block": 8,
+   "p": "0.03",
+   "repeat": 3
+  },
+  {
+   "block": 9,
+   "p": "0.5",
+   "repeat": 0
+  },
+  {
+   "block": 10,
+   "p": "0.001",
+   "repeat": 0
+  },
+  {
+   "block": 11,
+   "p": "0.003",
+   "repeat": 3
+  },
+  {
+   "block": 12,
+   "p": "0.3",
+   "repeat": 2
+  },
+  {
+   "block": 13,
+   "p": "0.03",
+   "repeat": 1
+  },
+  {
+   "block": 14,
+   "p": "0",
+   "repeat": 3
+  },
+  {
+   "block": 15,
+   "p": "0.2",
+   "repeat": 2
+  },
+  {
+   "block": 16,
+   "p": "0.5",
+   "repeat": 2
+  },
+  {
+   "block": 17,
+   "p": "0.1",
+   "repeat": 1
+  },
+  {
+   "block": 18,
+   "p": "0.3",
+   "repeat": 0
+  },
+  {
+   "block": 19,
+   "p": "0.03",
+   "repeat": 2
+  },
+  {
+   "block": 20,
+   "p": "0.9",
+   "repeat": 2
+  },
+  {
+   "block": 21,
+   "p": "0.2",
+   "repeat": 3
+  },
+  {
+   "block": 22,
+   "p": "0.9",
+   "repeat": 1
+  },
+  {
+   "block": 23,
+   "p": "0.3",
+   "repeat": 3
+  },
+  {
+   "block": 24,
+   "p": "0.9",
+   "repeat": 3
+  },
+  {
+   "block": 25,
+   "p": "0",
+   "repeat": 0
+  },
+  {
+   "block": 26,
+   "p": "0.1",
+   "repeat": 0
+  },
+  {
+   "block": 27,
+   "p": "0.5",
+   "repeat": 3
+  },
+  {
+   "block": 28,
+   "p": "0.001",
+   "repeat": 2
+  },
+  {
+   "block": 29,
+   "p": "0.03",
+   "repeat": 0
+  },
+  {
+   "block": 30,
+   "p": "0.2",
+   "repeat": 1
+  },
+  {
+   "block": 31,
+   "p": "0.01",
+   "repeat": 3
+  },
+  {
+   "block": 32,
+   "p": "0.9",
+   "repeat": 0
+  },
+  {
+   "block": 33,
+   "p": "0.001",
+   "repeat": 1
+  },
+  {
+   "block": 34,
+   "p": "0",
+   "repeat": 2
+  },
+  {
+   "block": 35,
+   "p": "0.01",
+   "repeat": 0
+  },
+  {
+   "block": 36,
+   "p": "0.003",
+   "repeat": 0
+  },
+  {
+   "block": 37,
+   "p": "0.2",
+   "repeat": 0
+  },
+  {
+   "block": 38,
+   "p": "0.1",
+   "repeat": 3
+  },
+  {
+   "block": 39,
+   "p": "0.01",
+   "repeat": 2
+  }
+ ],
+ "counts": {
+  "answers_received": 4000,
+  "blocks_done": 40,
+  "blocks_planned": 40,
+  "challenges_sent": 4000,
+  "pings_sent": 1000,
+  "pongs_received": 1000
+ },
+ "job_hello": {
+  "allowed_p": [
+   "0",
+   "0.001",
+   "0.003",
+   "0.01",
+   "0.03",
+   "0.1",
+   "0.2",
+   "0.3",
+   "0.5",
+   "0.9"
+  ],
+  "chains": 1024,
+  "data_seed": 1,
+  "fanout": 8,
+  "line_bytes": 64,
+  "lines_M": 1006632960,
+  "magic": "MCL-REMOTE",
+  "mono_ns": 3648728425058138,
+  "peer_device": 1,
+  "placement_seed": 7,
+  "proto": 1,
+  "rounds": 64,
+  "run_id": "remote-20261204T023131-gpu-server-j8537-b64-nu8-peer-spin",
+  "session": "73fb329585c581af",
+  "slow_route": "peer",
+  "spin": true,
+  "wall_ns": 1796351497082858343
+ },
+ "job_bye": {
+  "counts": {
+   "blocks": 40,
+   "challenges": 4000,
+   "errors": 0,
+   "pings": 1000
+  },
+  "per_p": {
+   "0": 400,
+   "0.001": 400,
+   "0.003": 400,
+   "0.01": 400,
+   "0.03": 400,
+   "0.1": 400,
+   "0.2": 400,
+   "0.3": 400,
+   "0.5": 400,
+   "0.9": 400
+  }
+ },
+ "started": {
+  "monotonic_ns": 1799837602900202,
+  "note": "wall time is a label only; every interval here is monotonic",
+  "wall_iso": "2026-12-04T02:31:26+0000",
+  "wall_ns": 1796351486020851786
+ },
+ "ended": {
+  "monotonic_ns": 1800066419881980,
+  "wall_iso": "2026-12-04T02:35:14+0000",
+  "wall_ns": 1796351714837832627
+ },
+ "auditor_file_sha256": "249a92dccadb090c62547732245888f532f155d85e51e126c563d9529894c9ba",
+ "problems": [],
+ "proto": 1,
+ "same_node_as_job": false,
+ "python_version": [
+  3,
+  12,
+  3
+ ],
+ "connected_mono_ns": 1799848653642658,
+ "cpu": {
+  "cpu_share_of_one_core": 0.9516845191181252,
+  "max_rss_kib_or_bytes": 22400,
+  "max_rss_note": "ru_maxrss: kibibytes on Linux, bytes on macOS",
+  "note": "user + system CPU time of this process over the whole session, as a share of one core",
+  "process_cpu_seconds": 217.761619067,
+  "wall_seconds": 228.817023596
+ },
+ "token_used": true,
+ "node": "auditor-node-2",
+ "host_cpu_count_os": 28
+}

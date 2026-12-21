@@ -1,0 +1,396 @@
+{
+ "program": "throughput",
+ "run_id": "throughput-20261129T001948-gpu-server-j7827",
+ "start_time": "2026-11-29T00:19:48.099+00:00",
+ "end_time": "2026-11-29T00:19:55.581+00:00",
+ "status": "ok",
+ "args": {
+  "block": 256,
+  "concurrency": [
+   1,
+   32,
+   256,
+   1024,
+   4096,
+   16384,
+   65536,
+   262144,
+   1048576
+  ],
+  "cpu_groups": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "cpu_prefetch": 1,
+  "cpu_target_reads": 16777216,
+  "cpu_threads": 0,
+  "device": 0,
+  "dry_run": false,
+  "fanout": 1,
+  "line_bytes": 64,
+  "max_rounds": 65536,
+  "min_rounds": 8,
+  "numa_node": "near",
+  "order_seed": 12345,
+  "peer_device": 1,
+  "reps": 3,
+  "routes": [
+   "cpu"
+  ],
+  "run_tag": "",
+  "seed": 1,
+  "sizes": [
+   64424509440
+  ],
+  "target_reads": 16777216,
+  "warmup": 1
+ },
+ "plan": {
+  "cpu_configs": [
+   {
+    "chains": 32,
+    "group": 1,
+    "rounds": 65536
+   },
+   {
+    "chains": 64,
+    "group": 2,
+    "rounds": 65536
+   },
+   {
+    "chains": 128,
+    "group": 4,
+    "rounds": 65536
+   },
+   {
+    "chains": 256,
+    "group": 8,
+    "rounds": 65536
+   },
+   {
+    "chains": 512,
+    "group": 16,
+    "rounds": 32768
+   },
+   {
+    "chains": 1024,
+    "group": 32,
+    "rounds": 16384
+   },
+   {
+    "chains": 2048,
+    "group": 64,
+    "rounds": 8192
+   }
+  ],
+  "cpu_prefetch": 1,
+  "cpu_threads": 32,
+  "fanout": 1,
+  "gpu_configs": [
+   {
+    "chains": 1,
+    "rounds": 65536
+   },
+   {
+    "chains": 32,
+    "rounds": 65536
+   },
+   {
+    "chains": 256,
+    "rounds": 65536
+   },
+   {
+    "chains": 1024,
+    "rounds": 16384
+   },
+   {
+    "chains": 4096,
+    "rounds": 4096
+   },
+   {
+    "chains": 16384,
+    "rounds": 1024
+   },
+   {
+    "chains": 65536,
+    "rounds": 256
+   },
+   {
+    "chains": 262144,
+    "rounds": 64
+   },
+   {
+    "chains": 1048576,
+    "rounds": 16
+   }
+  ],
+  "host_pinned_bytes_max": 0,
+  "launches": 28,
+  "line_bytes": 64,
+  "reps": 3,
+  "requested": [
+   "cpu/60GiB/G=1",
+   "cpu/60GiB/G=2",
+   "cpu/60GiB/G=4",
+   "cpu/60GiB/G=8",
+   "cpu/60GiB/G=16",
+   "cpu/60GiB/G=32",
+   "cpu/60GiB/G=64"
+  ],
+  "routes": [
+   "cpu"
+  ],
+  "seed": 1,
+  "sizes": [
+   "60GiB"
+  ],
+  "warmup": 1
+ },
+ "checks": {
+  "cpu/64424509440": {
+   "configs": [
+    {
+     "answer_cpu": "b42928f106b2f83e",
+     "answer_from_finals": "b42928f106b2f83e",
+     "chain_mismatches": [],
+     "config": [
+      32,
+      65536,
+      1,
+      1
+     ],
+     "ok": true
+    },
+    {
+     "answer_cpu": "ade607e04c10895e",
+     "answer_from_finals": "ade607e04c10895e",
+     "chain_mismatches": [],
+     "config": [
+      64,
+      65536,
+      1,
+      2
+     ],
+     "ok": true
+    },
+    {
+     "answer_cpu": "866966942c0691f5",
+     "answer_from_finals": "866966942c0691f5",
+     "chain_mismatches": [],
+     "config": [
+      128,
+      65536,
+      1,
+      4
+     ],
+     "ok": true
+    },
+    {
+     "answer_cpu": "e7be5ec10e74e5dc",
+     "answer_from_finals": "e7be5ec10e74e5dc",
+     "chain_mismatches": [],
+     "config": [
+      256,
+      65536,
+      1,
+      8
+     ],
+     "ok": true
+    },
+    {
+     "answer_cpu": "e1d4bf0812791102",
+     "answer_from_finals": "e1d4bf0812791102",
+     "chain_mismatches": [],
+     "config": [
+      512,
+      32768,
+      1,
+      16
+     ],
+     "ok": true
+    },
+    {
+     "answer_cpu": "afd8e474ddeedd56",
+     "answer_from_finals": "afd8e474ddeedd56",
+     "chain_mismatches": [],
+     "config": [
+      1024,
+      16384,
+      1,
+      32
+     ],
+     "ok": true
+    },
+    {
+     "answer_cpu": "cfcb34d7bd46b6fa",
+     "answer_from_finals": "cfcb34d7bd46b6fa",
+     "chain_mismatches": [],
+     "config": [
+      2048,
+      8192,
+      1,
+      64
+     ],
+     "ok": true
+    }
+   ],
+   "ok": true
+  }
+ },
+ "checks_ok": true,
+ "checks_status": "passed",
+ "coverage": {
+  "data_rows": 21,
+  "missing": [],
+  "requested": [
+   "cpu/60GiB/G=1",
+   "cpu/60GiB/G=2",
+   "cpu/60GiB/G=4",
+   "cpu/60GiB/G=8",
+   "cpu/60GiB/G=16",
+   "cpu/60GiB/G=32",
+   "cpu/60GiB/G=64"
+  ],
+  "rows": {
+   "cpu/60GiB/G=1": 3,
+   "cpu/60GiB/G=16": 3,
+   "cpu/60GiB/G=2": 3,
+   "cpu/60GiB/G=32": 3,
+   "cpu/60GiB/G=4": 3,
+   "cpu/60GiB/G=64": 3,
+   "cpu/60GiB/G=8": 3
+  }
+ },
+ "support": {
+  "enforced": true,
+  "insufficient": [],
+  "items": {
+   "cpu/60GiB/G=1": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "cpu/60GiB/G=16": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "cpu/60GiB/G=2": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "cpu/60GiB/G=32": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "cpu/60GiB/G=4": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "cpu/60GiB/G=64": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "cpu/60GiB/G=8": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   }
+  },
+  "max_loss_fraction": 0.05,
+  "min_valid": 3,
+  "needed_per_item": 3,
+  "planned_per_item": 3
+ },
+ "git": {
+  "commit": "7069558b504c2c6cef315eb71ac022196a253e2c",
+  "code_dir_dirty": false
+ },
+ "code_tree_sha256": "9fbe3182af30ed1f1899ea4cf7e94c4eddfc281ad547832aed200859d5800b4a",
+ "cpu_placement": {
+  "allowed_cpu_count": 32,
+  "allowed_cpus": "56-71,168-183",
+  "cores": 112,
+  "cores_fully_allowed": 16,
+  "cores_partly_allowed": 0,
+  "coverage": "partial",
+  "coverage_reason": "32 of the node's 224 online logical CPUs in this process's mask (socket 0: 0 of 112 allowed; socket 1: 32 of 112 allowed), 32 workers",
+  "coverage_rule": "whole-server: every online logical CPU of the node (both sockets, SMT siblings included) is in this process's mask, the C program has at least that many workers and inherits the mask; partial: not; unknown: not established. Observed before measuring",
+  "fields_are": "the worker process's (inherited unchanged: started without a prefix)",
+  "mempolicy": "default",
+  "mempolicy_reason": null,
+  "mems_allowed_list": "0-1",
+  "node_online_cpu_count": 224,
+  "node_online_cpus": "0-223",
+  "numactl_prefix": null,
+  "observed_in": "the Python process that starts mcl_cpu, before any prefix",
+  "region_placement": "first touch by the workers in the untimed fill (contiguous ranges, one per worker); then every worker reads random lines of the whole region",
+  "scope": "CPU placement partial (32 of the node's 224 online logical CPUs in this process's mask (socket 0: 0 of 112 allowed; socket 1: 32 of 112 allowed), 32 workers): observed allocation: 32 worker threads, not pinned, on the job's 32 allowed logical CPUs (56-71,168-183; SMT siblings not told apart), memory nodes 0-1, memory policy default, first-touch fill; not verified to be all physical cores, not an all-core ceiling",
+  "smt_active": "1",
+  "sockets": {
+   "0": {
+    "allowed": 0,
+    "allowed_cpus": "",
+    "online": 112,
+    "online_cpus": "0-55,112-167"
+   },
+   "1": {
+    "allowed": 32,
+    "allowed_cpus": "56-71,168-183",
+    "online": 112,
+    "online_cpus": "56-111,168-223"
+   }
+  },
+  "threads_per_core": 2,
+  "worker_process_scope": "inherited: the parent's CPU mask, memory nodes and memory policy, unchanged",
+  "worker_scratch": "allocated once per worker before the fill, reused by every launch (no allocation inside a timed interval)",
+  "workers": 32,
+  "workers_pinned": false
+ },
+ "cpu_route_placement": "the job's original placement: the C program inherits this process's CPU mask and memory policy, which were never changed",
+ "cpu_runs": [
+  {
+   "cmd": "<path> --lines 1006632960 --words 8 --seed 1 --threads 32 --prefetch 1 --reps 3 --warmup 1 --nonce-base 33616725803008 --check --dump-finals --config 32:65536:1:1 --config 64:65536:1:2 --config 128:65536:1:4 --config 256:65536:1:8 --config 512:32768:1:16 --config 1024:16384:1:32 --config 2048:8192:1:64",
+   "meta": {
+    "bytes": "64424509440",
+    "fill_seconds": "1.607505",
+    "lines": "1006632960",
+    "madvise_hugepage": "ok",
+    "prefetch": "1",
+    "scratch_allocated": "before_fill_by_each_worker",
+    "scratch_words_per_worker": "128",
+    "setup_seconds": "1.611756",
+    "threads": "32",
+    "words": "8"
+   },
+   "size": 64424509440,
+   "stderr": ""
+  }
+ ],
+ "numa": {
+  "allowed_cpu_count": 32,
+  "allowed_cpus": "56-71,168-183",
+  "allowed_cpus_now": "56-71,168-183",
+  "mems_allowed_list": "0-1",
+  "mems_allowed_list_now": "0-1",
+  "mempolicy_now": "default",
+  "numa_bound": false,
+  "target_node": null,
+  "gpu_numa_node": null,
+  "program_binds": false,
+  "binding_verified": null
+ },
+ "skipped": [],
+ "dropped_configs": [],
+ "node": "gpu-server",
+ "host_cpu_count_os": 224
+}

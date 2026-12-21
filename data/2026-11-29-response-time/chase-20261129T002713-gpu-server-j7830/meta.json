@@ -1,0 +1,915 @@
+{
+ "program": "chase",
+ "run_id": "chase-20261129T002713-gpu-server-j7830",
+ "start_time": "2026-11-29T00:27:13.397+00:00",
+ "end_time": "2026-11-29T00:27:34.305+00:00",
+ "status": "ok",
+ "args": {
+  "block": 256,
+  "chains": [
+   1024,
+   16384,
+   131072
+  ],
+  "check_cpu": false,
+  "device": 0,
+  "dry_run": false,
+  "fanout": [
+   1,
+   8,
+   64
+  ],
+  "line_bytes": 128,
+  "modes": [
+   "warp",
+   "thread"
+  ],
+  "no_check": false,
+  "order_seed": 12345,
+  "reps": 50,
+  "rounds": [
+   64
+  ],
+  "run_tag": "",
+  "seed": 1,
+  "size": 64424509440,
+  "timings": [
+   "service",
+   "response"
+  ],
+  "warmup": 3
+ },
+ "plan": {
+  "configs": [
+   {
+    "chains": 1024,
+    "fanout": 1,
+    "k_lines": 65536,
+    "mode": "warp",
+    "rounds": 64
+   },
+   {
+    "chains": 1024,
+    "fanout": 8,
+    "k_lines": 524288,
+    "mode": "warp",
+    "rounds": 64
+   },
+   {
+    "chains": 1024,
+    "fanout": 64,
+    "k_lines": 4194304,
+    "mode": "warp",
+    "rounds": 64
+   },
+   {
+    "chains": 16384,
+    "fanout": 1,
+    "k_lines": 1048576,
+    "mode": "warp",
+    "rounds": 64
+   },
+   {
+    "chains": 16384,
+    "fanout": 8,
+    "k_lines": 8388608,
+    "mode": "warp",
+    "rounds": 64
+   },
+   {
+    "chains": 16384,
+    "fanout": 64,
+    "k_lines": 67108864,
+    "mode": "warp",
+    "rounds": 64
+   },
+   {
+    "chains": 131072,
+    "fanout": 1,
+    "k_lines": 8388608,
+    "mode": "warp",
+    "rounds": 64
+   },
+   {
+    "chains": 131072,
+    "fanout": 8,
+    "k_lines": 67108864,
+    "mode": "warp",
+    "rounds": 64
+   },
+   {
+    "chains": 131072,
+    "fanout": 64,
+    "k_lines": 536870912,
+    "mode": "warp",
+    "rounds": 64
+   },
+   {
+    "chains": 1024,
+    "fanout": 1,
+    "k_lines": 65536,
+    "mode": "thread",
+    "rounds": 64
+   },
+   {
+    "chains": 1024,
+    "fanout": 8,
+    "k_lines": 524288,
+    "mode": "thread",
+    "rounds": 64
+   },
+   {
+    "chains": 1024,
+    "fanout": 64,
+    "k_lines": 4194304,
+    "mode": "thread",
+    "rounds": 64
+   },
+   {
+    "chains": 16384,
+    "fanout": 1,
+    "k_lines": 1048576,
+    "mode": "thread",
+    "rounds": 64
+   },
+   {
+    "chains": 16384,
+    "fanout": 8,
+    "k_lines": 8388608,
+    "mode": "thread",
+    "rounds": 64
+   },
+   {
+    "chains": 16384,
+    "fanout": 64,
+    "k_lines": 67108864,
+    "mode": "thread",
+    "rounds": 64
+   },
+   {
+    "chains": 131072,
+    "fanout": 1,
+    "k_lines": 8388608,
+    "mode": "thread",
+    "rounds": 64
+   },
+   {
+    "chains": 131072,
+    "fanout": 8,
+    "k_lines": 67108864,
+    "mode": "thread",
+    "rounds": 64
+   },
+   {
+    "chains": 131072,
+    "fanout": 64,
+    "k_lines": 536870912,
+    "mode": "thread",
+    "rounds": 64
+   }
+  ],
+  "host_pinned_bytes_max": 0,
+  "launches": 1908,
+  "nonces": "nonce(seed, index), index = this run's reserved range base + launch (meta.json nonce_range); checks use index 2^64-1",
+  "order_seed": 12345,
+  "region": {
+   "bytes_requested": 64424509440,
+   "bytes_used": 64424509440,
+   "line_bytes": 128,
+   "lines_M": 503316480,
+   "route": "hbm"
+  },
+  "reps": 50,
+  "seed": 1,
+  "timings": [
+   "service",
+   "response"
+  ],
+  "warmup": 3
+ },
+ "checks": {
+  "0": {
+   "answer_from_finals": "78d20ba83c530c2e",
+   "answer_gpu": "78d20ba83c530c2e",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1024,
+   "chains_checked": [
+    0,
+    129,
+    275,
+    522,
+    1023
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "mode": "warp",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "1": {
+   "answer_from_finals": "f6f2110c2e726d86",
+   "answer_gpu": "f6f2110c2e726d86",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1024,
+   "chains_checked": [
+    0,
+    115,
+    173,
+    187,
+    1023
+   ],
+   "fanout": 8,
+   "hold_ok": 1,
+   "mode": "warp",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "10": {
+   "answer_from_finals": "f6f2110c2e726d86",
+   "answer_gpu": "f6f2110c2e726d86",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1024,
+   "chains_checked": [
+    0,
+    925,
+    926,
+    953,
+    1023
+   ],
+   "fanout": 8,
+   "hold_ok": 1,
+   "mode": "thread",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "11": {
+   "answer_from_finals": "46fb3ffce09a9f0b",
+   "answer_gpu": "46fb3ffce09a9f0b",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1024,
+   "chains_checked": [
+    0,
+    550,
+    716,
+    971,
+    1023
+   ],
+   "fanout": 64,
+   "hold_ok": 1,
+   "mode": "thread",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "12": {
+   "answer_from_finals": "1352f7a87e6be775",
+   "answer_gpu": "1352f7a87e6be775",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 16384,
+   "chains_checked": [
+    0,
+    6085,
+    8487,
+    9527,
+    16383
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "mode": "thread",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "13": {
+   "answer_from_finals": "9a743728374e460e",
+   "answer_gpu": "9a743728374e460e",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 16384,
+   "chains_checked": [
+    0,
+    3500,
+    8091,
+    8883,
+    16383
+   ],
+   "fanout": 8,
+   "hold_ok": 1,
+   "mode": "thread",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "14": {
+   "answer_from_finals": "f37dbe768cc1f5c6",
+   "answer_gpu": "f37dbe768cc1f5c6",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 16384,
+   "chains_checked": [
+    0,
+    381,
+    1185,
+    6847,
+    16383
+   ],
+   "fanout": 64,
+   "hold_ok": 1,
+   "mode": "thread",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "15": {
+   "answer_from_finals": "45206e04129c8d98",
+   "answer_gpu": "45206e04129c8d98",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 131072,
+   "chains_checked": [
+    0,
+    94771,
+    123003,
+    125955,
+    131071
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "mode": "thread",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "16": {
+   "answer_from_finals": "d29c6d2b4ece6849",
+   "answer_gpu": "d29c6d2b4ece6849",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 131072,
+   "chains_checked": [
+    0,
+    79540,
+    95846,
+    108571,
+    131071
+   ],
+   "fanout": 8,
+   "hold_ok": 1,
+   "mode": "thread",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "17": {
+   "answer_from_finals": "ac0fbae9cfe9f65f",
+   "answer_gpu": "ac0fbae9cfe9f65f",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 131072,
+   "chains_checked": [
+    0,
+    32195,
+    47517,
+    117656,
+    131071
+   ],
+   "fanout": 64,
+   "hold_ok": 1,
+   "mode": "thread",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "2": {
+   "answer_from_finals": "46fb3ffce09a9f0b",
+   "answer_gpu": "46fb3ffce09a9f0b",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1024,
+   "chains_checked": [
+    0,
+    267,
+    487,
+    757,
+    1023
+   ],
+   "fanout": 64,
+   "hold_ok": 1,
+   "mode": "warp",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "3": {
+   "answer_from_finals": "1352f7a87e6be775",
+   "answer_gpu": "1352f7a87e6be775",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 16384,
+   "chains_checked": [
+    0,
+    3380,
+    7734,
+    9938,
+    16383
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "mode": "warp",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "4": {
+   "answer_from_finals": "9a743728374e460e",
+   "answer_gpu": "9a743728374e460e",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 16384,
+   "chains_checked": [
+    0,
+    950,
+    8370,
+    11748,
+    16383
+   ],
+   "fanout": 8,
+   "hold_ok": 1,
+   "mode": "warp",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "5": {
+   "answer_from_finals": "f37dbe768cc1f5c6",
+   "answer_gpu": "f37dbe768cc1f5c6",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 16384,
+   "chains_checked": [
+    0,
+    2640,
+    8572,
+    15893,
+    16383
+   ],
+   "fanout": 64,
+   "hold_ok": 1,
+   "mode": "warp",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "6": {
+   "answer_from_finals": "45206e04129c8d98",
+   "answer_gpu": "45206e04129c8d98",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 131072,
+   "chains_checked": [
+    0,
+    39544,
+    84890,
+    103500,
+    131071
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "mode": "warp",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "7": {
+   "answer_from_finals": "d29c6d2b4ece6849",
+   "answer_gpu": "d29c6d2b4ece6849",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 131072,
+   "chains_checked": [
+    0,
+    59429,
+    97101,
+    98400,
+    131071
+   ],
+   "fanout": 8,
+   "hold_ok": 1,
+   "mode": "warp",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "8": {
+   "answer_from_finals": "ac0fbae9cfe9f65f",
+   "answer_gpu": "ac0fbae9cfe9f65f",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 131072,
+   "chains_checked": [
+    0,
+    70027,
+    97861,
+    121374,
+    131071
+   ],
+   "fanout": 64,
+   "hold_ok": 1,
+   "mode": "warp",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "9": {
+   "answer_from_finals": "78d20ba83c530c2e",
+   "answer_gpu": "78d20ba83c530c2e",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1024,
+   "chains_checked": [
+    0,
+    66,
+    878,
+    988,
+    1023
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "mode": "thread",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  }
+ },
+ "checks_ok": true,
+ "checks_status": "passed",
+ "coverage": {
+  "data_rows": 1800,
+  "missing": [],
+  "requested": [
+   "warp/c=1024/l=64/nu=1/b=128/service",
+   "warp/c=1024/l=64/nu=1/b=128/response",
+   "warp/c=1024/l=64/nu=8/b=128/service",
+   "warp/c=1024/l=64/nu=8/b=128/response",
+   "warp/c=1024/l=64/nu=64/b=128/service",
+   "warp/c=1024/l=64/nu=64/b=128/response",
+   "warp/c=16384/l=64/nu=1/b=128/service",
+   "warp/c=16384/l=64/nu=1/b=128/response",
+   "warp/c=16384/l=64/nu=8/b=128/service",
+   "warp/c=16384/l=64/nu=8/b=128/response",
+   "warp/c=16384/l=64/nu=64/b=128/service",
+   "warp/c=16384/l=64/nu=64/b=128/response",
+   "warp/c=131072/l=64/nu=1/b=128/service",
+   "warp/c=131072/l=64/nu=1/b=128/response",
+   "warp/c=131072/l=64/nu=8/b=128/service",
+   "warp/c=131072/l=64/nu=8/b=128/response",
+   "warp/c=131072/l=64/nu=64/b=128/service",
+   "warp/c=131072/l=64/nu=64/b=128/response",
+   "thread/c=1024/l=64/nu=1/b=128/service",
+   "thread/c=1024/l=64/nu=1/b=128/response",
+   "thread/c=1024/l=64/nu=8/b=128/service",
+   "thread/c=1024/l=64/nu=8/b=128/response",
+   "thread/c=1024/l=64/nu=64/b=128/service",
+   "thread/c=1024/l=64/nu=64/b=128/response",
+   "thread/c=16384/l=64/nu=1/b=128/service",
+   "thread/c=16384/l=64/nu=1/b=128/response",
+   "thread/c=16384/l=64/nu=8/b=128/service",
+   "thread/c=16384/l=64/nu=8/b=128/response",
+   "thread/c=16384/l=64/nu=64/b=128/service",
+   "thread/c=16384/l=64/nu=64/b=128/response",
+   "thread/c=131072/l=64/nu=1/b=128/service",
+   "thread/c=131072/l=64/nu=1/b=128/response",
+   "thread/c=131072/l=64/nu=8/b=128/service",
+   "thread/c=131072/l=64/nu=8/b=128/response",
+   "thread/c=131072/l=64/nu=64/b=128/service",
+   "thread/c=131072/l=64/nu=64/b=128/response"
+  ],
+  "rows": {
+   "thread/c=1024/l=64/nu=1/b=128/response": 50,
+   "thread/c=1024/l=64/nu=1/b=128/service": 50,
+   "thread/c=1024/l=64/nu=64/b=128/response": 50,
+   "thread/c=1024/l=64/nu=64/b=128/service": 50,
+   "thread/c=1024/l=64/nu=8/b=128/response": 50,
+   "thread/c=1024/l=64/nu=8/b=128/service": 50,
+   "thread/c=131072/l=64/nu=1/b=128/response": 50,
+   "thread/c=131072/l=64/nu=1/b=128/service": 50,
+   "thread/c=131072/l=64/nu=64/b=128/response": 50,
+   "thread/c=131072/l=64/nu=64/b=128/service": 50,
+   "thread/c=131072/l=64/nu=8/b=128/response": 50,
+   "thread/c=131072/l=64/nu=8/b=128/service": 50,
+   "thread/c=16384/l=64/nu=1/b=128/response": 50,
+   "thread/c=16384/l=64/nu=1/b=128/service": 50,
+   "thread/c=16384/l=64/nu=64/b=128/response": 50,
+   "thread/c=16384/l=64/nu=64/b=128/service": 50,
+   "thread/c=16384/l=64/nu=8/b=128/response": 50,
+   "thread/c=16384/l=64/nu=8/b=128/service": 50,
+   "warp/c=1024/l=64/nu=1/b=128/response": 50,
+   "warp/c=1024/l=64/nu=1/b=128/service": 50,
+   "warp/c=1024/l=64/nu=64/b=128/response": 50,
+   "warp/c=1024/l=64/nu=64/b=128/service": 50,
+   "warp/c=1024/l=64/nu=8/b=128/response": 50,
+   "warp/c=1024/l=64/nu=8/b=128/service": 50,
+   "warp/c=131072/l=64/nu=1/b=128/response": 50,
+   "warp/c=131072/l=64/nu=1/b=128/service": 50,
+   "warp/c=131072/l=64/nu=64/b=128/response": 50,
+   "warp/c=131072/l=64/nu=64/b=128/service": 50,
+   "warp/c=131072/l=64/nu=8/b=128/response": 50,
+   "warp/c=131072/l=64/nu=8/b=128/service": 50,
+   "warp/c=16384/l=64/nu=1/b=128/response": 50,
+   "warp/c=16384/l=64/nu=1/b=128/service": 50,
+   "warp/c=16384/l=64/nu=64/b=128/response": 50,
+   "warp/c=16384/l=64/nu=64/b=128/service": 50,
+   "warp/c=16384/l=64/nu=8/b=128/response": 50,
+   "warp/c=16384/l=64/nu=8/b=128/service": 50
+  }
+ },
+ "support": {
+  "enforced": true,
+  "insufficient": [],
+  "items": {
+   "thread/c=1024/l=64/nu=1/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=1024/l=64/nu=1/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=1024/l=64/nu=64/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=1024/l=64/nu=64/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=1024/l=64/nu=8/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=1024/l=64/nu=8/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=131072/l=64/nu=1/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=131072/l=64/nu=1/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=131072/l=64/nu=64/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=131072/l=64/nu=64/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=131072/l=64/nu=8/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=131072/l=64/nu=8/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=16384/l=64/nu=1/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=16384/l=64/nu=1/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=16384/l=64/nu=64/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=16384/l=64/nu=64/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=16384/l=64/nu=8/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "thread/c=16384/l=64/nu=8/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=1024/l=64/nu=1/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=1024/l=64/nu=1/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=1024/l=64/nu=64/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=1024/l=64/nu=64/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=1024/l=64/nu=8/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=1024/l=64/nu=8/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=131072/l=64/nu=1/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=131072/l=64/nu=1/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=131072/l=64/nu=64/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=131072/l=64/nu=64/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=131072/l=64/nu=8/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=131072/l=64/nu=8/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=16384/l=64/nu=1/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=16384/l=64/nu=1/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=16384/l=64/nu=64/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=16384/l=64/nu=64/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=16384/l=64/nu=8/b=128/response": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   },
+   "warp/c=16384/l=64/nu=8/b=128/service": {
+    "lost": 0,
+    "planned": 50,
+    "valid": 50
+   }
+  },
+  "max_loss_fraction": 0.05,
+  "min_valid": 40,
+  "needed_per_item": 48,
+  "planned_per_item": 50
+ },
+ "git": {
+  "commit": "7069558b504c2c6cef315eb71ac022196a253e2c",
+  "code_dir_dirty": false
+ },
+ "code_tree_sha256": "9fbe3182af30ed1f1899ea4cf7e94c4eddfc281ad547832aed200859d5800b4a",
+ "timing_constants": {
+  "hold_cycle_cap_per_ns": 8,
+  "hold_ns": 2000000,
+  "hold_valid_fraction": 0.5
+ },
+ "clock_policy": {
+  "mode": "observe only",
+  "note": "no clock, power limit or GPU setting is changed by this package; clocks, power, temperature and clock-event reasons are recorded by nvidia-smi queries at start and end and by NVML samples before and after every launch"
+ },
+ "numa": {
+  "allowed_cpu_count": 8,
+  "allowed_cpus": "56-59,168-171",
+  "allowed_cpus_now": "56-59,168-171",
+  "mems_allowed_list": "0-1",
+  "mems_allowed_list_now": "0-1",
+  "mempolicy_now": "default",
+  "numa_bound": false,
+  "target_node": null,
+  "gpu_numa_node": 1,
+  "program_binds": false,
+  "binding_verified": null
+ },
+ "gpus": [
+  {
+   "canMapHostMemory": 1,
+   "clockRate": 1980000,
+   "device_index": 0,
+   "directManagedMemAccessFromHost": 0,
+   "l2CacheSize": 52428800,
+   "major": 9,
+   "maxThreadsPerMultiProcessor": 2048,
+   "mem_free_at_start": 84462927872,
+   "mem_total": 85017493504,
+   "memoryBusWidth": 5120,
+   "memoryClockRate": 2619000,
+   "minor": 0,
+   "multiProcessorCount": 132,
+   "name": "NVIDIA H100 80GB HBM3",
+   "pageableMemoryAccess": 0,
+   "pageableMemoryAccessUsesHostPageTables": 0,
+   "pciBusID": 157,
+   "pciDeviceID": 0,
+   "pciDomainID": 0,
+   "pci_bus_id": "gpu2",
+   "persistingL2CacheMaxSize": 32768000,
+   "regsPerMultiprocessor": 65536,
+   "sharedMemPerMultiprocessor": 233472,
+   "totalGlobalMem": 85017493504,
+   "unifiedAddressing": 1,
+   "uuid": "gpu2"
+  }
+ ],
+ "versions": {
+  "cuda_driver": 13000,
+  "cuda_runtime": 12060,
+  "cupy": "13.3.0",
+  "numpy": "1.26.4",
+  "nvrtc": [
+   12,
+   6
+  ],
+  "pynvml": "present"
+ },
+ "gpu_labels": [
+  "gpu2"
+ ],
+ "node": "gpu-server",
+ "host_cpu_count_os": 224
+}

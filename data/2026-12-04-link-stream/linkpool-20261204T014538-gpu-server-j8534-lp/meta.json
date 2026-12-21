@@ -1,0 +1,718 @@
+{
+ "program": "linkpool",
+ "run_id": "linkpool-20261204T014538-gpu-server-j8534-lp",
+ "start_time": "2026-12-04T01:45:38.761+00:00",
+ "end_time": "2026-12-04T01:46:48.356+00:00",
+ "status": "ok",
+ "args": {
+  "block": 256,
+  "buf_share": "0.25",
+  "calib_windows": 512,
+  "chains": 1024,
+  "device": 0,
+  "dry_run": false,
+  "estimate": false,
+  "fanouts": [
+   64,
+   8
+  ],
+  "guard": 64,
+  "inflight": 4,
+  "line_bytes": 64,
+  "mode": "warp",
+  "modes": [
+   "nostream",
+   "honest",
+   "withhold:0",
+   "withhold:0.01",
+   "withhold:0.1",
+   "withhold:0.5",
+   "withhold:1"
+  ],
+  "numa_node": "near",
+  "order_seed": 12345,
+  "passes": 4,
+  "pool_key": null,
+  "pool_size": 64424509440,
+  "region_size": 64424509440,
+  "reps": 100,
+  "ring_windows": 128,
+  "rounds": 64,
+  "run_tag": "lp",
+  "seed": 1,
+  "skip_seed": 11,
+  "warmup": 3,
+  "window_bytes": 33554432
+ },
+ "plan": {
+  "buf_share": "0.25",
+  "calib_windows": 512,
+  "check_rule": "every launch: the answer vs the answer of all GPU per-chain values, and ONE sampled chain (check_chain) vs lp_chain_final with the launch's head and mode (final value and on-demand count); the first block of each mode: chains 0, c-1 and 3 random on the check nonce",
+  "data_key": "803be1dfac842450",
+  "estimate": {
+   "assumptions": {
+    "fill_hbm_Bps": 100000000000.0,
+    "fill_host_Bps": 5000000000.0,
+    "finish_s": 60.0,
+    "hbm_launch_s": 0.002,
+    "host_lines_per_s": 10000000.0,
+    "launch_overhead_s": 0.02,
+    "link_Bps": 20000000000.0,
+    "mix_s": 2e-06,
+    "pin_Bps": 2000000000.0,
+    "setup_s": 90.0
+   },
+   "block_starts_s": 6.0129542144000006,
+   "calibration_s": 1.073741824,
+   "check_launches_s": 8.239363328,
+   "fill_pool_s": 12.884901888,
+   "fill_region_s": 0.6442450944,
+   "finish_s": 60.0,
+   "launches_s": 200.27429273599998,
+   "note": "an ESTIMATE from stated assumptions (mcl/linkpool.py EST), not a measurement; the on-node stop budget (mcl/budget.py) protects the job if it is wrong",
+   "pin_pool_s": 32.21225472,
+   "setup_s": 90.0,
+   "total_s": 411.34175380479996
+  },
+  "host_pinned_bytes_max": 64424509440,
+  "host_pinned_explicit": {
+   "answer slot": 64,
+   "head word": 64,
+   "pool": 64424509440
+  },
+  "inflight": 4,
+  "line_words": 8,
+  "mode": "warp",
+  "modes": {
+   "honest": {
+    "omega": "0",
+    "skip_all": 0,
+    "skip_thr": "0"
+   },
+   "nostream": {
+    "omega": "0",
+    "skip_all": 0,
+    "skip_thr": "0"
+   },
+   "withhold:0": {
+    "omega": "0",
+    "skip_all": 0,
+    "skip_thr": "0"
+   },
+   "withhold:0.01": {
+    "omega": "0.01",
+    "skip_all": 0,
+    "skip_thr": "184467440737095516"
+   },
+   "withhold:0.1": {
+    "omega": "0.1",
+    "skip_all": 0,
+    "skip_thr": "1844674407370955161"
+   },
+   "withhold:0.5": {
+    "omega": "0.5",
+    "skip_all": 0,
+    "skip_thr": "9223372036854775808"
+   },
+   "withhold:1": {
+    "omega": "1",
+    "skip_all": 1,
+    "skip_thr": "0"
+   }
+  },
+  "order_seed": 12345,
+  "passes": 4,
+  "pool": {
+   "bytes": 64424509440,
+   "content": "word(g) = mix(pool_key + (g+1) GOLDEN), filled by the GPU through the mapped pointer; never regenerated",
+   "pinned": "cudaHostAlloc Portable|Mapped, one allocation",
+   "pool_key": "492b8d6066c09227",
+   "windows_NP": 1920
+  },
+  "region": {
+   "bytes": 64424509440,
+   "content": "word(g) of data_key(seed), as detect",
+   "line_bytes": 64,
+   "lines_M": 1006632960,
+   "placement": "HBM"
+  },
+  "reps": 100,
+  "ring": {
+   "bytes": 4294967296,
+   "guard_g": 64,
+   "n_read": 64,
+   "placement": "HBM (cudaMalloc)",
+   "win_lines": 524288,
+   "window_bytes": 33554432,
+   "windows_R": 128
+  },
+  "seed": 1,
+  "shapes": {
+   "64": {
+    "buf_reads_per_launch": 1048576,
+    "chains": 1024,
+    "fanout": 64,
+    "kb": 16,
+    "rounds": 64
+   },
+   "8": {
+    "buf_reads_per_launch": 131072,
+    "chains": 1024,
+    "fanout": 8,
+    "kb": 2,
+    "rounds": 64
+   }
+  },
+  "skip_key": "28d942f46828131b",
+  "skip_seed": 11,
+  "timing": "service",
+  "warmup": 3
+ },
+ "checks": {
+  "honest/nu=64": {
+   "answer_from_finals": "d1e585ba050ba615",
+   "answer_gpu": "d1e585ba050ba615",
+   "answer_kernel_ok": true,
+   "block_first_index": 7169,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    62,
+    200,
+    480,
+    1023
+   ],
+   "head_gpu": 7299,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 0,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "honest/nu=8": {
+   "answer_from_finals": "e35bfc5a91f32483",
+   "answer_gpu": "e35bfc5a91f32483",
+   "answer_kernel_ok": true,
+   "block_first_index": 7169,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    13,
+    350,
+    953,
+    1023
+   ],
+   "head_gpu": 7730,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 0,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "nostream/nu=64": {
+   "answer_from_finals": "216ba534604ff1b7",
+   "answer_gpu": "216ba534604ff1b7",
+   "answer_kernel_ok": true,
+   "block_first_index": 13071,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    591,
+    775,
+    873,
+    1023
+   ],
+   "head_gpu": 13198,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 0,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "nostream/nu=8": {
+   "answer_from_finals": "fdfdd9490f4c64e6",
+   "answer_gpu": "fdfdd9490f4c64e6",
+   "answer_kernel_ok": true,
+   "block_first_index": 13071,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    85,
+    835,
+    850,
+    1023
+   ],
+   "head_gpu": 13198,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 0,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "per_launch": {
+   "failed_invalid": [],
+   "failed_valid": [],
+   "launches": 1568,
+   "ok": 1568,
+   "rule": "every launch: the answer vs the answer of all GPU per-chain values, and ONE sampled chain (check_chain) vs lp_chain_final with the launch's head and mode (final value and on-demand count); the first block of each mode: chains 0, c-1 and 3 random on the check nonce"
+  },
+  "withhold:0.01/nu=64": {
+   "answer_from_finals": "8bfaaf5ff39b7b2f",
+   "answer_gpu": "8bfaaf5ff39b7b2f",
+   "answer_kernel_ok": true,
+   "block_first_index": 16598,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    238,
+    610,
+    719,
+    1023
+   ],
+   "head_gpu": 16728,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 0,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "withhold:0.01/nu=8": {
+   "answer_from_finals": "db786bd919732760",
+   "answer_gpu": "db786bd919732760",
+   "answer_kernel_ok": true,
+   "block_first_index": 16598,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    331,
+    434,
+    778,
+    1023
+   ],
+   "head_gpu": 17087,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 3972,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "withhold:0.1/nu=64": {
+   "answer_from_finals": "8112f82677346e58",
+   "answer_gpu": "8112f82677346e58",
+   "answer_kernel_ok": true,
+   "block_first_index": 4460,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    63,
+    66,
+    662,
+    1023
+   ],
+   "head_gpu": 4590,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 98298,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "withhold:0.1/nu=8": {
+   "answer_from_finals": "37e4b8ee89911e54",
+   "answer_gpu": "37e4b8ee89911e54",
+   "answer_kernel_ok": true,
+   "block_first_index": 4460,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    107,
+    375,
+    661,
+    1023
+   ],
+   "head_gpu": 5100,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 22480,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "withhold:0.5/nu=64": {
+   "answer_from_finals": "59af3a4ab24d4e76",
+   "answer_gpu": "59af3a4ab24d4e76",
+   "answer_kernel_ok": true,
+   "block_first_index": 13199,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    388,
+    610,
+    867,
+    1023
+   ],
+   "head_gpu": 13330,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 508055,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "withhold:0.5/nu=8": {
+   "answer_from_finals": "8c5fc0e7febc363a",
+   "answer_gpu": "8c5fc0e7febc363a",
+   "answer_kernel_ok": true,
+   "block_first_index": 13199,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    357,
+    393,
+    417,
+    1023
+   ],
+   "head_gpu": 13690,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 79426,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "withhold:0/nu=64": {
+   "answer_from_finals": "372ea373e99652b8",
+   "answer_gpu": "372ea373e99652b8",
+   "answer_kernel_ok": true,
+   "block_first_index": 10601,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    79,
+    251,
+    421,
+    1023
+   ],
+   "head_gpu": 10731,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 0,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "withhold:0/nu=8": {
+   "answer_from_finals": "fdeed75bc7bfc4ad",
+   "answer_gpu": "fdeed75bc7bfc4ad",
+   "answer_kernel_ok": true,
+   "block_first_index": 10601,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    21,
+    115,
+    813,
+    1023
+   ],
+   "head_gpu": 11252,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 0,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "withhold:1/nu=64": {
+   "answer_from_finals": "61d35cef1d6532e2",
+   "answer_gpu": "61d35cef1d6532e2",
+   "answer_kernel_ok": true,
+   "block_first_index": 644,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    238,
+    547,
+    979,
+    1023
+   ],
+   "head_gpu": 774,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 1048576,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  },
+  "withhold:1/nu=8": {
+   "answer_from_finals": "3730ccc7a0790aaf",
+   "answer_gpu": "3730ccc7a0790aaf",
+   "answer_kernel_ok": true,
+   "block_first_index": 644,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    131,
+    503,
+    786,
+    1023
+   ],
+   "head_gpu": 1219,
+   "hold_ok": 1,
+   "invalid_reason": "",
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "ondemand_total": 131072,
+   "rule": "a chain mismatch on an INVALID check launch (a read may have raced a copy) is recorded, not a failure; the answer kernel must agree with the GPU's own chain values in every case",
+   "valid": true
+  }
+ },
+ "checks_ok": true,
+ "checks_status": "passed",
+ "coverage": {
+  "data_rows": 1400,
+  "missing": [],
+  "requested": [
+   "nostream/nu=64",
+   "nostream/nu=8",
+   "honest/nu=64",
+   "honest/nu=8",
+   "withhold:0/nu=64",
+   "withhold:0/nu=8",
+   "withhold:0.01/nu=64",
+   "withhold:0.01/nu=8",
+   "withhold:0.1/nu=64",
+   "withhold:0.1/nu=8",
+   "withhold:0.5/nu=64",
+   "withhold:0.5/nu=8",
+   "withhold:1/nu=64",
+   "withhold:1/nu=8"
+  ],
+  "rows": {
+   "honest/nu=64": 100,
+   "honest/nu=8": 100,
+   "nostream/nu=64": 100,
+   "nostream/nu=8": 100,
+   "withhold:0.01/nu=64": 100,
+   "withhold:0.01/nu=8": 100,
+   "withhold:0.1/nu=64": 100,
+   "withhold:0.1/nu=8": 100,
+   "withhold:0.5/nu=64": 100,
+   "withhold:0.5/nu=8": 100,
+   "withhold:0/nu=64": 100,
+   "withhold:0/nu=8": 100,
+   "withhold:1/nu=64": 100,
+   "withhold:1/nu=8": 100
+  }
+ },
+ "git": {
+  "commit": "1738be560086ba59f3a38c62acefde37a2656c79",
+  "code_dir_dirty": false
+ },
+ "code_tree_sha256": "4ab9544e3c83fe49ab51ad4828ea454a66ba22537bab8af77968ef75c8d7350e",
+ "timing_constants": {
+  "hold_cycle_cap_per_ns": 8,
+  "hold_ns": 2000000,
+  "hold_valid_fraction": 0.5
+ },
+ "clock_policy": {
+  "mode": "observe only",
+  "note": "no clock, power limit or GPU setting is changed by this package; clocks, power, temperature and clock-event reasons are recorded by nvidia-smi queries at start and end and by NVML samples before and after every launch"
+ },
+ "regions": [
+  {
+   "alloc_seconds": 0.004337404854595661,
+   "bytes": 64424509440,
+   "fill_seconds": 0.042143240105360746,
+   "filled_by_device": 0,
+   "line_bytes": 64,
+   "lines": 1006632960,
+   "route": "hbm"
+  },
+  {
+   "alloc_seconds": 19.51056774519384,
+   "bytes": 64424509440,
+   "device_pointer_method": "cudaPointerGetAttributes.devicePointer",
+   "fill_seconds": 1.527030035853386,
+   "filled_by_device": 0,
+   "host_numa": {
+    "basis": "the binding requested for this run and accepted: numactl --membind=0 set the memory policy before the program started, so before this buffer was allocated. This states the binding, not an observation of where the buffer's pages are; no page is counted",
+    "buffer": {
+     "bytes": 64424509440,
+     "start": "0x7335e0000000"
+    },
+    "placement": "bound",
+    "reason": null,
+    "snapshots": {
+     "entry": 0,
+     "file": "host_numa_snapshots.json",
+     "label": "diagnostic only: two non-atomic snapshots, not evidence of the placement"
+    },
+    "target_node": 0
+   },
+   "host_pointer": "0x7335e0000000",
+   "line_bytes": 64,
+   "lines": 1006632960,
+   "pinned_bytes": 64424509440,
+   "route": "host",
+   "what": "the pool (1920 windows of 33554432 bytes)"
+  },
+  {
+   "bytes": 4294967296,
+   "route": "ring (hbm)",
+   "window_bytes": 33554432,
+   "windows": 128
+  },
+  {
+   "bytes": 64,
+   "device_pointer_method": "cudaPointerGetAttributes.devicePointer",
+   "route": "head word (pinned, mapped)"
+  }
+ ],
+ "numa": {
+  "allowed_cpu_count": 208,
+  "allowed_cpus": "0-51,56-107,112-163,168-219",
+  "allowed_cpus_now": "0-51,112-163",
+  "mems_allowed_list": "0-1",
+  "mems_allowed_list_now": "0-1",
+  "mempolicy_now": "bind:0",
+  "numa_bound": true,
+  "target_node": 0,
+  "gpu_numa_node": 0,
+  "program_binds": true,
+  "binding_verified": true
+ },
+ "gpus": [
+  {
+   "canMapHostMemory": 1,
+   "clockRate": 1980000,
+   "device_index": 0,
+   "directManagedMemAccessFromHost": 0,
+   "l2CacheSize": 52428800,
+   "major": 9,
+   "maxThreadsPerMultiProcessor": 2048,
+   "mem_free_at_start": 84458733568,
+   "mem_total": 85017493504,
+   "memoryBusWidth": 5120,
+   "memoryClockRate": 2619000,
+   "minor": 0,
+   "multiProcessorCount": 132,
+   "name": "NVIDIA H100 80GB HBM3",
+   "pageableMemoryAccess": 0,
+   "pageableMemoryAccessUsesHostPageTables": 0,
+   "pciBusID": 27,
+   "pciDeviceID": 0,
+   "pciDomainID": 0,
+   "pci_bus_id": "gpu0",
+   "persistingL2CacheMaxSize": 32768000,
+   "regsPerMultiprocessor": 65536,
+   "sharedMemPerMultiprocessor": 233472,
+   "totalGlobalMem": 85017493504,
+   "unifiedAddressing": 1,
+   "uuid": "gpu0"
+  }
+ ],
+ "calibration": {
+  "elapsed_ns": 309283438,
+  "first_index": 128,
+  "median_window_ns": 605073,
+  "pace_ns": 605251.3463796477,
+  "rate_Bps": 55438839088.43512,
+  "rate_from_median_Bps": 55455179788.2239,
+  "use": "pace_ns (elapsed ns per index of the honest calibration stream): the withholding streamer's ABSOLUTE publication schedule (index i of a block due at anchor + (i - i0) pace_ns; stream.csv due_ns); median_window_ns: a record",
+  "windows": 512
+ },
+ "streamer": {
+  "clock": "time.monotonic_ns (host monotonic)",
+  "inflight": 4,
+  "pacing": {
+   "pace_ns": 605251.3463796477,
+   "per_mode": {
+    "withhold:0": {
+     "late_ns_max": 13956234,
+     "paced": 8122,
+     "reanchor_ns": 11535228,
+     "reanchors": 1
+    },
+    "withhold:0.01": {
+     "late_ns_max": 1866056,
+     "paced": 7902,
+     "reanchor_ns": 0,
+     "reanchors": 0
+    },
+    "withhold:0.1": {
+     "late_ns_max": 1988755,
+     "paced": 8427,
+     "reanchor_ns": 0,
+     "reanchors": 0
+    },
+    "withhold:0.5": {
+     "late_ns_max": 1976158,
+     "paced": 10054,
+     "reanchor_ns": 0,
+     "reanchors": 0
+    },
+    "withhold:1": {
+     "late_ns_max": 2108800,
+     "paced": 12698,
+     "reanchor_ns": 0,
+     "reanchors": 0
+    }
+   },
+   "rule": "withholding modes: absolute schedule, index i due at anchor + (i - i0) x calibration pace_ns (stream.csv due_ns); at most --inflight windows of catch-up, beyond that the anchor moves (reanchors, reanchor_ns: the schedule time given up); late_ns_max: the latest publication after its due time"
+  },
+  "switch_interval_before_s": 0.005,
+  "switch_interval_s": 0.0002,
+  "thread": "Python threading.Thread; CuPy memcpyAsync / Event.synchronize on its own non-blocking stream"
+ },
+ "key_note": "timing strategies, not key secrecy: the pool key is recorded here; no mode regenerates the pool",
+ "no_secret_workload": "the link time a withholding streamer frees is measured (stream rates), not used: no other work runs on the link or the GPU",
+ "versions": {
+  "cuda_driver": 13000,
+  "cuda_runtime": 12060,
+  "cupy": "13.3.0",
+  "numpy": "1.26.4",
+  "nvrtc": [
+   12,
+   6
+  ],
+  "pynvml": "present"
+ },
+ "gpu_labels": [
+  "gpu0"
+ ],
+ "node": "gpu-server",
+ "host_cpu_count_os": 224
+}

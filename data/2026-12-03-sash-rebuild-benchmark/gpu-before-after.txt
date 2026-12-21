@@ -1,0 +1,14 @@
+NVSMI_ID=gpu2
+CUDA_ENV_SH=<path>
+CUDA_HOME=<path>
+NVCC_ON_PATH=<path>
+NVCC_RELEASE=13.0
+NVCC_VERSION=nvcc: NVIDIA (R) Cuda compiler driver|Copyright (c) 2005-2025 NVIDIA Corporation|Built on Wed_Aug_20_01:58:59_PM_PDT_2025|Cuda compilation tools, release 13.0, V13.0.88|Build cuda_13.0.r13.0/compiler.36424714_0|
+WHEN=before
+UTC=2026-12-03T01:45:10Z
+SMI=NVIDIA H100 80GB HBM3, gpu2, gpu2, 345 MHz, 1980 MHz, 2619 MHz, 2619 MHz, 71.80 W, 700.00 W, 32, 0x0000000000000001, P0|
+PYTHON=<path>
+TORCH=torch=2.13.0+cu130 cuda=13.0 device=NVIDIA H100 80GB HBM3 capability=9.0 total_memory=85017493504 ext_cuda_home=<path>
+WHEN=after
+UTC=2026-12-03T01:46:57Z
+SMI=NVIDIA H100 80GB HBM3, gpu2, gpu2, 1980 MHz, 1980 MHz, 2619 MHz, 2619 MHz, 306.56 W, 700.00 W, 39, 0x0000000000000000, P0|

@@ -1,0 +1,11 @@
+Jobs on the GPU server from 2026-11-29T00:00:00, as listed by the cluster's accounting after the jobs
+ended (sacct -a -X -N <server> -S 2026-11-29T00:00:00). Columns: job, user, job name, start, end,
+allocated resources. Job 7779 is another user's job (two processors, no GPU); jobs 7825 to 7830 are ours.
+
+7779  other-user   other-job       2026-11-26T06:35:22  Unknown              billing=2,cpu=2,mem=1G,node=1
+7825  our-user     mcl-smoke       2026-11-29T00:14:35  2026-11-29T00:15:32  billing=16,cpu=16,gres/gpu:h100=2,gres/gpu=2,mem=128G,node=1
+7826  our-user     mcl-latency     2026-11-29T00:15:32  2026-11-29T00:18:31  billing=8,cpu=8,gres/gpu:h100=2,gres/gpu=2,mem=128G,node=1
+7827  our-user     mcl-throughput  2026-11-29T00:18:31  2026-11-29T00:24:40  billing=32,cpu=32,gres/gpu:h100=2,gres/gpu=2,mem=128G,node=1
+7828  our-user     mcl-detect-64   2026-11-29T00:24:41  2026-11-29T00:25:48  billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=128G,node=1
+7829  our-user     mcl-detect-128  2026-11-29T00:25:48  2026-11-29T00:26:56  billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=128G,node=1
+7830  our-user     mcl-chase       2026-11-29T00:26:56  2026-11-29T00:28:14  billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=32G,node=1

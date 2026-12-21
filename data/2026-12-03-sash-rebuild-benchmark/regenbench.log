@@ -1,0 +1,11 @@
+arena 8.0 GiB, 40.6 M probes per answer; all resident: 6.1528 ms
+regenerate   0.1% of pages: butterfly    23.161 ms (+   17.008), sloth     6.570 ms (+    0.417)
+regenerate   0.3% of pages: butterfly    23.728 ms (+   17.575), sloth     6.953 ms (+    0.800)
+regenerate   1.0% of pages: butterfly    31.212 ms (+   25.060), sloth     8.880 ms (+    2.728)
+regenerate   3.0% of pages: butterfly    80.621 ms (+   74.468), sloth    15.913 ms (+    9.760)
+regenerate  10.0% of pages: butterfly   257.138 ms (+  250.985), sloth    41.344 ms (+   35.191)
+regenerate 100.0% of pages: butterfly   290.522 ms (+  284.369), sloth   353.801 ms (+  347.648)
+restore 0.25 GiB from zeros: butterfly    0.186 ms (   1440 GB/s), sloth    3.928 ms (     68 GB/s)
+restore  0.5 GiB from zeros: butterfly    0.364 ms (   1471 GB/s), sloth    7.842 ms (     68 GB/s)
+restore  1.0 GiB from zeros: butterfly    0.722 ms (   1486 GB/s), sloth   15.673 ms (     68 GB/s)
+restore  2.0 GiB from zeros: butterfly    1.434 ms (   1497 GB/s), sloth   31.320 ms (     69 GB/s)

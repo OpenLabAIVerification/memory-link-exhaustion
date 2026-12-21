@@ -1,0 +1,440 @@
+{
+ "program": "latency",
+ "run_id": "latency-20261129T001536-gpu-server-j7826",
+ "start_time": "2026-11-29T00:15:36.779+00:00",
+ "end_time": "2026-11-29T00:16:18.595+00:00",
+ "status": "ok",
+ "args": {
+  "clip_to": 64424509440,
+  "device": 0,
+  "dry_run": false,
+  "line_bytes": 64,
+  "numa_node": "near",
+  "order_seed": 12345,
+  "peer_device": 1,
+  "reads": 20000,
+  "ref_check": "first",
+  "reps": 5,
+  "routes": [
+   "hbm",
+   "host",
+   "peer"
+  ],
+  "run_tag": "",
+  "seed": 1,
+  "sizes": [
+   1073741824,
+   8589934592,
+   64424509440
+  ],
+  "warm_reads": 1000
+ },
+ "plan": {
+  "device": 0,
+  "host_pinned_bytes_max": 64424509440,
+  "launches": 45,
+  "line_bytes": 64,
+  "peer_device": 1,
+  "reads": 20000,
+  "reps": 5,
+  "requested": [
+   "hbm/1GiB",
+   "host/1GiB",
+   "peer/1GiB",
+   "hbm/8GiB",
+   "host/8GiB",
+   "peer/8GiB",
+   "hbm/60GiB",
+   "host/60GiB",
+   "peer/60GiB"
+  ],
+  "routes": [
+   "hbm",
+   "host",
+   "peer"
+  ],
+  "rows_expected": 900000,
+  "seed": 1,
+  "sizes": [
+   {
+    "bytes": 1073741824,
+    "human": "1GiB",
+    "lines_M": 16777216
+   },
+   {
+    "bytes": 8589934592,
+    "human": "8GiB",
+    "lines_M": 134217728
+   },
+   {
+    "bytes": 64424509440,
+    "human": "60GiB",
+    "lines_M": 1006632960
+   }
+  ],
+  "sizes_dropped_by_clip_to": [],
+  "warm_reads": 1000
+ },
+ "checks": {
+  "ref_checks_run": 9,
+  "ref_ok_all": true
+ },
+ "checks_ok": true,
+ "checks_status": "passed",
+ "coverage": {
+  "data_rows": 900000,
+  "missing": [],
+  "requested": [
+   "hbm/1GiB",
+   "host/1GiB",
+   "peer/1GiB",
+   "hbm/8GiB",
+   "host/8GiB",
+   "peer/8GiB",
+   "hbm/60GiB",
+   "host/60GiB",
+   "peer/60GiB"
+  ],
+  "rows": {
+   "hbm/1GiB": 100000,
+   "hbm/60GiB": 100000,
+   "hbm/8GiB": 100000,
+   "host/1GiB": 100000,
+   "host/60GiB": 100000,
+   "host/8GiB": 100000,
+   "peer/1GiB": 100000,
+   "peer/60GiB": 100000,
+   "peer/8GiB": 100000
+  }
+ },
+ "support": {
+  "enforced": true,
+  "insufficient": [],
+  "items": {
+   "hbm/1GiB": {
+    "lost": 0,
+    "planned": 100000,
+    "valid": 100000
+   },
+   "hbm/60GiB": {
+    "lost": 0,
+    "planned": 100000,
+    "valid": 100000
+   },
+   "hbm/8GiB": {
+    "lost": 0,
+    "planned": 100000,
+    "valid": 100000
+   },
+   "host/1GiB": {
+    "lost": 0,
+    "planned": 100000,
+    "valid": 100000
+   },
+   "host/60GiB": {
+    "lost": 0,
+    "planned": 100000,
+    "valid": 100000
+   },
+   "host/8GiB": {
+    "lost": 0,
+    "planned": 100000,
+    "valid": 100000
+   },
+   "peer/1GiB": {
+    "lost": 0,
+    "planned": 100000,
+    "valid": 100000
+   },
+   "peer/60GiB": {
+    "lost": 0,
+    "planned": 100000,
+    "valid": 100000
+   },
+   "peer/8GiB": {
+    "lost": 0,
+    "planned": 100000,
+    "valid": 100000
+   }
+  },
+  "max_loss_fraction": 0.05,
+  "min_valid": 10000,
+  "needed_per_item": 95000,
+  "planned_per_item": 100000
+ },
+ "git": {
+  "commit": "7069558b504c2c6cef315eb71ac022196a253e2c",
+  "code_dir_dirty": false
+ },
+ "code_tree_sha256": "9fbe3182af30ed1f1899ea4cf7e94c4eddfc281ad547832aed200859d5800b4a",
+ "timing_constants": {
+  "hold_cycle_cap_per_ns": 8,
+  "hold_ns": 2000000,
+  "hold_valid_fraction": 0.5
+ },
+ "clock_policy": {
+  "mode": "observe only",
+  "note": "no clock, power limit or GPU setting is changed by this package; clocks, power, temperature and clock-event reasons are recorded by nvidia-smi queries at start and end and by NVML samples before and after every launch"
+ },
+ "regions": [
+  {
+   "alloc_seconds": 0.0008208788931369781,
+   "bytes": 1073741824,
+   "fill_seconds": 0.0005317223258316517,
+   "filled_by_device": 0,
+   "line_bytes": 64,
+   "lines": 16777216,
+   "route": "hbm",
+   "size_bytes": 1073741824
+  },
+  {
+   "alloc_seconds": 0.6015704749152064,
+   "bytes": 1073741824,
+   "device_pointer_method": "cudaPointerGetAttributes.devicePointer",
+   "fill_seconds": 0.030858641024678946,
+   "filled_by_device": 0,
+   "host_numa": {
+    "basis": "the binding requested for this run and accepted: numactl --membind=1 set the memory policy before the program started, so before this buffer was allocated. This states the binding, not an observation of where the buffer's pages are; no page is counted",
+    "buffer": {
+     "bytes": 1073741824,
+     "start": "0x7f30c0000000"
+    },
+    "placement": "bound",
+    "reason": null,
+    "snapshots": {
+     "entry": 0,
+     "file": "host_numa_snapshots.json",
+     "label": "diagnostic only: two non-atomic snapshots, not evidence of the placement"
+    },
+    "target_node": 1
+   },
+   "host_pointer": "0x7f30c0000000",
+   "line_bytes": 64,
+   "lines": 16777216,
+   "pinned_bytes": 1073741824,
+   "route": "host",
+   "size_bytes": 1073741824
+  },
+  {
+   "alloc_seconds": 0.011889887042343616,
+   "bytes": 1073741824,
+   "fill_seconds": 0.0013323919847607613,
+   "filled_by_device": 1,
+   "line_bytes": 64,
+   "lines": 16777216,
+   "peer_device": 1,
+   "peer_uuid": "gpu3",
+   "route": "peer",
+   "size_bytes": 1073741824
+  },
+  {
+   "alloc_seconds": 0.0008629979565739632,
+   "bytes": 8589934592,
+   "fill_seconds": 0.0029314300045371056,
+   "filled_by_device": 0,
+   "line_bytes": 64,
+   "lines": 134217728,
+   "route": "hbm",
+   "size_bytes": 8589934592
+  },
+  {
+   "alloc_seconds": 2.6423622090369463,
+   "bytes": 8589934592,
+   "device_pointer_method": "cudaPointerGetAttributes.devicePointer",
+   "fill_seconds": 0.19701574090868235,
+   "filled_by_device": 0,
+   "host_numa": {
+    "basis": "the binding requested for this run and accepted: numactl --membind=1 set the memory policy before the program started, so before this buffer was allocated. This states the binding, not an observation of where the buffer's pages are; no page is counted",
+    "buffer": {
+     "bytes": 8589934592,
+     "start": "0x7f2d40000000"
+    },
+    "placement": "bound",
+    "reason": null,
+    "snapshots": {
+     "entry": 1,
+     "file": "host_numa_snapshots.json",
+     "label": "diagnostic only: two non-atomic snapshots, not evidence of the placement"
+    },
+    "target_node": 1
+   },
+   "host_pointer": "0x7f2d40000000",
+   "line_bytes": 64,
+   "lines": 134217728,
+   "pinned_bytes": 8589934592,
+   "route": "host",
+   "size_bytes": 8589934592
+  },
+  {
+   "alloc_seconds": 0.010173432063311338,
+   "bytes": 8589934592,
+   "fill_seconds": 0.002797147259116173,
+   "filled_by_device": 1,
+   "line_bytes": 64,
+   "lines": 134217728,
+   "peer_device": 1,
+   "peer_uuid": "gpu3",
+   "route": "peer",
+   "size_bytes": 8589934592
+  },
+  {
+   "alloc_seconds": 0.004353960044682026,
+   "bytes": 64424509440,
+   "fill_seconds": 0.02049312274903059,
+   "filled_by_device": 0,
+   "line_bytes": 64,
+   "lines": 1006632960,
+   "route": "hbm",
+   "size_bytes": 64424509440
+  },
+  {
+   "alloc_seconds": 19.953875940293074,
+   "bytes": 64424509440,
+   "device_pointer_method": "cudaPointerGetAttributes.devicePointer",
+   "fill_seconds": 1.5261526787653565,
+   "filled_by_device": 0,
+   "host_numa": {
+    "basis": "the binding requested for this run and accepted: numactl --membind=1 set the memory policy before the program started, so before this buffer was allocated. This states the binding, not an observation of where the buffer's pages are; no page is counted",
+    "buffer": {
+     "bytes": 64424509440,
+     "start": "0x7f1340000000"
+    },
+    "placement": "bound",
+    "reason": null,
+    "snapshots": {
+     "entry": 2,
+     "file": "host_numa_snapshots.json",
+     "label": "diagnostic only: two non-atomic snapshots, not evidence of the placement"
+    },
+    "target_node": 1
+   },
+   "host_pointer": "0x7f1340000000",
+   "line_bytes": 64,
+   "lines": 1006632960,
+   "pinned_bytes": 64424509440,
+   "route": "host",
+   "size_bytes": 64424509440
+  },
+  {
+   "alloc_seconds": 0.013369667809456587,
+   "bytes": 64424509440,
+   "fill_seconds": 0.020528507884591818,
+   "filled_by_device": 1,
+   "line_bytes": 64,
+   "lines": 1006632960,
+   "peer_device": 1,
+   "peer_uuid": "gpu3",
+   "route": "peer",
+   "size_bytes": 64424509440
+  }
+ ],
+ "numa": {
+  "allowed_cpu_count": 8,
+  "allowed_cpus": "56-59,168-171",
+  "allowed_cpus_now": "56-59,168-171",
+  "mems_allowed_list": "0-1",
+  "mems_allowed_list_now": "0-1",
+  "mempolicy_now": "bind:1",
+  "numa_bound": true,
+  "target_node": 1,
+  "gpu_numa_node": 1,
+  "program_binds": true,
+  "binding_verified": true
+ },
+ "gpus": [
+  {
+   "canMapHostMemory": 1,
+   "clockRate": 1980000,
+   "device_index": 0,
+   "directManagedMemAccessFromHost": 0,
+   "l2CacheSize": 52428800,
+   "major": 9,
+   "maxThreadsPerMultiProcessor": 2048,
+   "mem_free_at_start": 84460830720,
+   "mem_total": 85017493504,
+   "memoryBusWidth": 5120,
+   "memoryClockRate": 2619000,
+   "minor": 0,
+   "multiProcessorCount": 132,
+   "name": "NVIDIA H100 80GB HBM3",
+   "pageableMemoryAccess": 0,
+   "pageableMemoryAccessUsesHostPageTables": 0,
+   "pciBusID": 157,
+   "pciDeviceID": 0,
+   "pciDomainID": 0,
+   "pci_bus_id": "gpu2",
+   "persistingL2CacheMaxSize": 32768000,
+   "regsPerMultiprocessor": 65536,
+   "sharedMemPerMultiprocessor": 233472,
+   "totalGlobalMem": 85017493504,
+   "unifiedAddressing": 1,
+   "uuid": "gpu2"
+  },
+  {
+   "canMapHostMemory": 1,
+   "clockRate": 1980000,
+   "device_index": 1,
+   "directManagedMemAccessFromHost": 0,
+   "l2CacheSize": 52428800,
+   "major": 9,
+   "maxThreadsPerMultiProcessor": 2048,
+   "mem_free_at_start": 84460830720,
+   "mem_total": 85017493504,
+   "memoryBusWidth": 5120,
+   "memoryClockRate": 2619000,
+   "minor": 0,
+   "multiProcessorCount": 132,
+   "name": "NVIDIA H100 80GB HBM3",
+   "pageableMemoryAccess": 0,
+   "pageableMemoryAccessUsesHostPageTables": 0,
+   "pciBusID": 195,
+   "pciDeviceID": 0,
+   "pciDomainID": 0,
+   "pci_bus_id": "gpu3",
+   "persistingL2CacheMaxSize": 32768000,
+   "regsPerMultiprocessor": 65536,
+   "sharedMemPerMultiprocessor": 233472,
+   "totalGlobalMem": 85017493504,
+   "unifiedAddressing": 1,
+   "uuid": "gpu3"
+  }
+ ],
+ "columns": {
+  "results.csv": {
+   "cycles": "measured: SM cycles per read (clock64 bracket; machine-code order not inspected)",
+   "launch": "the launch (launches.csv row) the read belongs to",
+   "ns": "ESTIMATE, not a validated per-read ns: cycles x the launch-average ns/cycle (globaltimer delta / clock64 delta of the whole timed loop); empty when the launch is rejected",
+   "ns_net": "ESTIMATE, not a validated per-read ns: (cycles - timer overhead) x the launch-average ns/cycle (globaltimer delta / clock64 delta of the whole timed loop); empty when the launch is rejected; may be < 0 (the overhead is a minimum)",
+   "overhead_cycles": "measured: the launch's timer overhead, the minimum cycles of an empty bracket (256 tries)",
+   "read_idx": "index of the timed read in its launch, 0 .. n_reads-1",
+   "rep": "repetition (its launch's)",
+   "route": "memory route of the read (its launch's)",
+   "size_bytes": "region size (its launch's)"
+  }
+ },
+ "skipped": [],
+ "timer_rejected": {
+  "by_label": {},
+  "detail": [],
+  "launches": 0,
+  "rule": "clock64 and globaltimer deltas integers > 0, timer overhead >= 0, no read (and not all reads together) longer than the timed loop's clock64 delta (latency.launch_problem); every read row as latency.read_check accepts it"
+ },
+ "peer_unavailable": null,
+ "versions": {
+  "cuda_driver": 13000,
+  "cuda_runtime": 12060,
+  "cupy": "13.3.0",
+  "numpy": "1.26.4",
+  "nvrtc": [
+   12,
+   6
+  ],
+  "pynvml": "present"
+ },
+ "gpu_labels": [
+  "gpu2",
+  "gpu3"
+ ],
+ "node": "gpu-server",
+ "host_cpu_count_os": 224
+}

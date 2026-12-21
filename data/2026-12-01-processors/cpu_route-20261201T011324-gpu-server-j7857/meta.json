@@ -1,0 +1,880 @@
+{
+ "program": "cpu_route",
+ "run_id": "cpu_route-20261201T011324-gpu-server-j7857",
+ "start_time": "2026-12-01T01:13:24.871+00:00",
+ "end_time": "2026-12-01T01:14:11.968+00:00",
+ "status": "ok",
+ "args": {
+  "chains": [
+   1024,
+   16384,
+   131072
+  ],
+  "dry_run": false,
+  "fanout": [
+   1,
+   8,
+   64
+  ],
+  "groups": [
+   1,
+   8,
+   32
+  ],
+  "line_bytes": 64,
+  "prefetch": 1,
+  "reps": 10,
+  "rounds": [
+   64
+  ],
+  "run_tag": "",
+  "seed": 1,
+  "size": 64424509440,
+  "threads": 0,
+  "warmup": 1
+ },
+ "plan": {
+  "configs": [
+   {
+    "chains": 1024,
+    "fanout": 1,
+    "group": 1,
+    "k_lines": 65536,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 16
+   },
+   {
+    "chains": 1024,
+    "fanout": 1,
+    "group": 8,
+    "k_lines": 65536,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 128
+   },
+   {
+    "chains": 1024,
+    "fanout": 1,
+    "group": 32,
+    "k_lines": 65536,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 512
+   },
+   {
+    "chains": 1024,
+    "fanout": 8,
+    "group": 1,
+    "k_lines": 524288,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 72
+   },
+   {
+    "chains": 1024,
+    "fanout": 8,
+    "group": 8,
+    "k_lines": 524288,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 576
+   },
+   {
+    "chains": 1024,
+    "fanout": 8,
+    "group": 32,
+    "k_lines": 524288,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 2304
+   },
+   {
+    "chains": 1024,
+    "fanout": 64,
+    "group": 1,
+    "k_lines": 4194304,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 520
+   },
+   {
+    "chains": 1024,
+    "fanout": 64,
+    "group": 8,
+    "k_lines": 4194304,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 4160
+   },
+   {
+    "chains": 1024,
+    "fanout": 64,
+    "group": 32,
+    "k_lines": 4194304,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 16640
+   },
+   {
+    "chains": 16384,
+    "fanout": 1,
+    "group": 1,
+    "k_lines": 1048576,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 16
+   },
+   {
+    "chains": 16384,
+    "fanout": 1,
+    "group": 8,
+    "k_lines": 1048576,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 128
+   },
+   {
+    "chains": 16384,
+    "fanout": 1,
+    "group": 32,
+    "k_lines": 1048576,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 512
+   },
+   {
+    "chains": 16384,
+    "fanout": 8,
+    "group": 1,
+    "k_lines": 8388608,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 72
+   },
+   {
+    "chains": 16384,
+    "fanout": 8,
+    "group": 8,
+    "k_lines": 8388608,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 576
+   },
+   {
+    "chains": 16384,
+    "fanout": 8,
+    "group": 32,
+    "k_lines": 8388608,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 2304
+   },
+   {
+    "chains": 16384,
+    "fanout": 64,
+    "group": 1,
+    "k_lines": 67108864,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 520
+   },
+   {
+    "chains": 16384,
+    "fanout": 64,
+    "group": 8,
+    "k_lines": 67108864,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 4160
+   },
+   {
+    "chains": 16384,
+    "fanout": 64,
+    "group": 32,
+    "k_lines": 67108864,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 16640
+   },
+   {
+    "chains": 131072,
+    "fanout": 1,
+    "group": 1,
+    "k_lines": 8388608,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 16
+   },
+   {
+    "chains": 131072,
+    "fanout": 1,
+    "group": 8,
+    "k_lines": 8388608,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 128
+   },
+   {
+    "chains": 131072,
+    "fanout": 1,
+    "group": 32,
+    "k_lines": 8388608,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 512
+   },
+   {
+    "chains": 131072,
+    "fanout": 8,
+    "group": 1,
+    "k_lines": 67108864,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 72
+   },
+   {
+    "chains": 131072,
+    "fanout": 8,
+    "group": 8,
+    "k_lines": 67108864,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 576
+   },
+   {
+    "chains": 131072,
+    "fanout": 8,
+    "group": 32,
+    "k_lines": 67108864,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 2304
+   },
+   {
+    "chains": 131072,
+    "fanout": 64,
+    "group": 1,
+    "k_lines": 536870912,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 520
+   },
+   {
+    "chains": 131072,
+    "fanout": 64,
+    "group": 8,
+    "k_lines": 536870912,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 4160
+   },
+   {
+    "chains": 131072,
+    "fanout": 64,
+    "group": 32,
+    "k_lines": 536870912,
+    "rounds": 64,
+    "scratch_bytes_per_worker": 16640
+   }
+  ],
+  "launches": 297,
+  "order": "configurations in the order given, repetition by repetition (not shuffled)",
+  "prefetch": 1,
+  "region": {
+   "bytes_requested": 64424509440,
+   "bytes_used": 64424509440,
+   "line_bytes": 64,
+   "lines_M": 1006632960,
+   "route": "cpu (host DRAM, mmap, not pinned)"
+  },
+  "reps": 10,
+  "seed": 1,
+  "threads": 208,
+  "warmup": 1
+ },
+ "checks": {
+  "configs": [
+   {
+    "answer_cpu": "270807a9099b1b73",
+    "answer_from_finals": "270807a9099b1b73",
+    "chain_mismatches": [],
+    "config": [
+     1024,
+     64,
+     1,
+     1
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "270807a9099b1b73",
+    "answer_from_finals": "270807a9099b1b73",
+    "chain_mismatches": [],
+    "config": [
+     1024,
+     64,
+     1,
+     8
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "270807a9099b1b73",
+    "answer_from_finals": "270807a9099b1b73",
+    "chain_mismatches": [],
+    "config": [
+     1024,
+     64,
+     1,
+     32
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "c6eae8e1b89ed59e",
+    "answer_from_finals": "c6eae8e1b89ed59e",
+    "chain_mismatches": [],
+    "config": [
+     1024,
+     64,
+     8,
+     1
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "c6eae8e1b89ed59e",
+    "answer_from_finals": "c6eae8e1b89ed59e",
+    "chain_mismatches": [],
+    "config": [
+     1024,
+     64,
+     8,
+     8
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "c6eae8e1b89ed59e",
+    "answer_from_finals": "c6eae8e1b89ed59e",
+    "chain_mismatches": [],
+    "config": [
+     1024,
+     64,
+     8,
+     32
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "a74cedf49d9010cf",
+    "answer_from_finals": "a74cedf49d9010cf",
+    "chain_mismatches": [],
+    "config": [
+     1024,
+     64,
+     64,
+     1
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "a74cedf49d9010cf",
+    "answer_from_finals": "a74cedf49d9010cf",
+    "chain_mismatches": [],
+    "config": [
+     1024,
+     64,
+     64,
+     8
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "a74cedf49d9010cf",
+    "answer_from_finals": "a74cedf49d9010cf",
+    "chain_mismatches": [],
+    "config": [
+     1024,
+     64,
+     64,
+     32
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "6024506467517b08",
+    "answer_from_finals": "6024506467517b08",
+    "chain_mismatches": [],
+    "config": [
+     16384,
+     64,
+     1,
+     1
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "6024506467517b08",
+    "answer_from_finals": "6024506467517b08",
+    "chain_mismatches": [],
+    "config": [
+     16384,
+     64,
+     1,
+     8
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "6024506467517b08",
+    "answer_from_finals": "6024506467517b08",
+    "chain_mismatches": [],
+    "config": [
+     16384,
+     64,
+     1,
+     32
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "45ac7ed85423eb9d",
+    "answer_from_finals": "45ac7ed85423eb9d",
+    "chain_mismatches": [],
+    "config": [
+     16384,
+     64,
+     8,
+     1
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "45ac7ed85423eb9d",
+    "answer_from_finals": "45ac7ed85423eb9d",
+    "chain_mismatches": [],
+    "config": [
+     16384,
+     64,
+     8,
+     8
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "45ac7ed85423eb9d",
+    "answer_from_finals": "45ac7ed85423eb9d",
+    "chain_mismatches": [],
+    "config": [
+     16384,
+     64,
+     8,
+     32
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "3dc1757dae286465",
+    "answer_from_finals": "3dc1757dae286465",
+    "chain_mismatches": [],
+    "config": [
+     16384,
+     64,
+     64,
+     1
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "3dc1757dae286465",
+    "answer_from_finals": "3dc1757dae286465",
+    "chain_mismatches": [],
+    "config": [
+     16384,
+     64,
+     64,
+     8
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "3dc1757dae286465",
+    "answer_from_finals": "3dc1757dae286465",
+    "chain_mismatches": [],
+    "config": [
+     16384,
+     64,
+     64,
+     32
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "a8e263448aa033f9",
+    "answer_from_finals": "a8e263448aa033f9",
+    "chain_mismatches": [],
+    "config": [
+     131072,
+     64,
+     1,
+     1
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "a8e263448aa033f9",
+    "answer_from_finals": "a8e263448aa033f9",
+    "chain_mismatches": [],
+    "config": [
+     131072,
+     64,
+     1,
+     8
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "a8e263448aa033f9",
+    "answer_from_finals": "a8e263448aa033f9",
+    "chain_mismatches": [],
+    "config": [
+     131072,
+     64,
+     1,
+     32
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "85ed412c07890bfa",
+    "answer_from_finals": "85ed412c07890bfa",
+    "chain_mismatches": [],
+    "config": [
+     131072,
+     64,
+     8,
+     1
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "85ed412c07890bfa",
+    "answer_from_finals": "85ed412c07890bfa",
+    "chain_mismatches": [],
+    "config": [
+     131072,
+     64,
+     8,
+     8
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "85ed412c07890bfa",
+    "answer_from_finals": "85ed412c07890bfa",
+    "chain_mismatches": [],
+    "config": [
+     131072,
+     64,
+     8,
+     32
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "0148de5d82c5d490",
+    "answer_from_finals": "0148de5d82c5d490",
+    "chain_mismatches": [],
+    "config": [
+     131072,
+     64,
+     64,
+     1
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "0148de5d82c5d490",
+    "answer_from_finals": "0148de5d82c5d490",
+    "chain_mismatches": [],
+    "config": [
+     131072,
+     64,
+     64,
+     8
+    ],
+    "ok": true
+   },
+   {
+    "answer_cpu": "0148de5d82c5d490",
+    "answer_from_finals": "0148de5d82c5d490",
+    "chain_mismatches": [],
+    "config": [
+     131072,
+     64,
+     64,
+     32
+    ],
+    "ok": true
+   }
+  ],
+  "ok": true
+ },
+ "checks_ok": true,
+ "checks_status": "passed",
+ "coverage": {
+  "data_rows": 270,
+  "missing": [],
+  "requested": [
+   "chains=1024/rounds=64/fanout=1/group=1",
+   "chains=1024/rounds=64/fanout=1/group=8",
+   "chains=1024/rounds=64/fanout=1/group=32",
+   "chains=1024/rounds=64/fanout=8/group=1",
+   "chains=1024/rounds=64/fanout=8/group=8",
+   "chains=1024/rounds=64/fanout=8/group=32",
+   "chains=1024/rounds=64/fanout=64/group=1",
+   "chains=1024/rounds=64/fanout=64/group=8",
+   "chains=1024/rounds=64/fanout=64/group=32",
+   "chains=16384/rounds=64/fanout=1/group=1",
+   "chains=16384/rounds=64/fanout=1/group=8",
+   "chains=16384/rounds=64/fanout=1/group=32",
+   "chains=16384/rounds=64/fanout=8/group=1",
+   "chains=16384/rounds=64/fanout=8/group=8",
+   "chains=16384/rounds=64/fanout=8/group=32",
+   "chains=16384/rounds=64/fanout=64/group=1",
+   "chains=16384/rounds=64/fanout=64/group=8",
+   "chains=16384/rounds=64/fanout=64/group=32",
+   "chains=131072/rounds=64/fanout=1/group=1",
+   "chains=131072/rounds=64/fanout=1/group=8",
+   "chains=131072/rounds=64/fanout=1/group=32",
+   "chains=131072/rounds=64/fanout=8/group=1",
+   "chains=131072/rounds=64/fanout=8/group=8",
+   "chains=131072/rounds=64/fanout=8/group=32",
+   "chains=131072/rounds=64/fanout=64/group=1",
+   "chains=131072/rounds=64/fanout=64/group=8",
+   "chains=131072/rounds=64/fanout=64/group=32"
+  ],
+  "rows": {
+   "chains=1024/rounds=64/fanout=1/group=1": 10,
+   "chains=1024/rounds=64/fanout=1/group=32": 10,
+   "chains=1024/rounds=64/fanout=1/group=8": 10,
+   "chains=1024/rounds=64/fanout=64/group=1": 10,
+   "chains=1024/rounds=64/fanout=64/group=32": 10,
+   "chains=1024/rounds=64/fanout=64/group=8": 10,
+   "chains=1024/rounds=64/fanout=8/group=1": 10,
+   "chains=1024/rounds=64/fanout=8/group=32": 10,
+   "chains=1024/rounds=64/fanout=8/group=8": 10,
+   "chains=131072/rounds=64/fanout=1/group=1": 10,
+   "chains=131072/rounds=64/fanout=1/group=32": 10,
+   "chains=131072/rounds=64/fanout=1/group=8": 10,
+   "chains=131072/rounds=64/fanout=64/group=1": 10,
+   "chains=131072/rounds=64/fanout=64/group=32": 10,
+   "chains=131072/rounds=64/fanout=64/group=8": 10,
+   "chains=131072/rounds=64/fanout=8/group=1": 10,
+   "chains=131072/rounds=64/fanout=8/group=32": 10,
+   "chains=131072/rounds=64/fanout=8/group=8": 10,
+   "chains=16384/rounds=64/fanout=1/group=1": 10,
+   "chains=16384/rounds=64/fanout=1/group=32": 10,
+   "chains=16384/rounds=64/fanout=1/group=8": 10,
+   "chains=16384/rounds=64/fanout=64/group=1": 10,
+   "chains=16384/rounds=64/fanout=64/group=32": 10,
+   "chains=16384/rounds=64/fanout=64/group=8": 10,
+   "chains=16384/rounds=64/fanout=8/group=1": 10,
+   "chains=16384/rounds=64/fanout=8/group=32": 10,
+   "chains=16384/rounds=64/fanout=8/group=8": 10
+  }
+ },
+ "support": {
+  "enforced": true,
+  "insufficient": [],
+  "items": {
+   "chains=1024/rounds=64/fanout=1/group=1": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=1024/rounds=64/fanout=1/group=32": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=1024/rounds=64/fanout=1/group=8": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=1024/rounds=64/fanout=64/group=1": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=1024/rounds=64/fanout=64/group=32": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=1024/rounds=64/fanout=64/group=8": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=1024/rounds=64/fanout=8/group=1": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=1024/rounds=64/fanout=8/group=32": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=1024/rounds=64/fanout=8/group=8": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=131072/rounds=64/fanout=1/group=1": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=131072/rounds=64/fanout=1/group=32": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=131072/rounds=64/fanout=1/group=8": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=131072/rounds=64/fanout=64/group=1": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=131072/rounds=64/fanout=64/group=32": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=131072/rounds=64/fanout=64/group=8": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=131072/rounds=64/fanout=8/group=1": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=131072/rounds=64/fanout=8/group=32": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=131072/rounds=64/fanout=8/group=8": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=16384/rounds=64/fanout=1/group=1": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=16384/rounds=64/fanout=1/group=32": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=16384/rounds=64/fanout=1/group=8": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=16384/rounds=64/fanout=64/group=1": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=16384/rounds=64/fanout=64/group=32": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=16384/rounds=64/fanout=64/group=8": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=16384/rounds=64/fanout=8/group=1": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=16384/rounds=64/fanout=8/group=32": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   },
+   "chains=16384/rounds=64/fanout=8/group=8": {
+    "lost": 0,
+    "planned": 10,
+    "valid": 10
+   }
+  },
+  "max_loss_fraction": 0.05,
+  "min_valid": 10,
+  "needed_per_item": 10,
+  "planned_per_item": 10
+ },
+ "git": {
+  "commit": "ced044a345a0bc8ba57bacea1cbcb3e526e3268b",
+  "code_dir_dirty": false
+ },
+ "code_tree_sha256": "112164718376512d156be74a1ce363561dbc4f0fcc6023f8980ca0762b4aefd6",
+ "cpu_placement": {
+  "allowed_cpu_count": 208,
+  "allowed_cpus": "0-51,56-107,112-163,168-219",
+  "cores": 112,
+  "cores_fully_allowed": 104,
+  "cores_partly_allowed": 0,
+  "coverage": "partial",
+  "coverage_reason": "208 of the node's 224 online logical CPUs in this process's mask (socket 0: 104 of 112 allowed; socket 1: 104 of 112 allowed), 208 workers",
+  "coverage_rule": "whole-server: every online logical CPU of the node (both sockets, SMT siblings included) is in this process's mask, the C program has at least that many workers and inherits the mask; partial: not; unknown: not established. Observed before measuring",
+  "fields_are": "the worker process's (inherited unchanged: started without a prefix)",
+  "mempolicy": "default",
+  "mempolicy_reason": null,
+  "mems_allowed_list": "0-1",
+  "node_online_cpu_count": 224,
+  "node_online_cpus": "0-223",
+  "numactl_prefix": null,
+  "observed_in": "the Python process that starts mcl_cpu, before any prefix",
+  "region_placement": "first touch by the workers in the untimed fill (contiguous ranges, one per worker); then every worker reads random lines of the whole region",
+  "scope": "CPU placement partial (208 of the node's 224 online logical CPUs in this process's mask (socket 0: 104 of 112 allowed; socket 1: 104 of 112 allowed), 208 workers): observed allocation: 208 worker threads, not pinned, on the job's 208 allowed logical CPUs (0-51,56-107,112-163,168-219; SMT siblings not told apart), memory nodes 0-1, memory policy default, first-touch fill; not verified to be all physical cores, not an all-core ceiling",
+  "smt_active": "1",
+  "sockets": {
+   "0": {
+    "allowed": 104,
+    "allowed_cpus": "0-51,112-163",
+    "online": 112,
+    "online_cpus": "0-55,112-167"
+   },
+   "1": {
+    "allowed": 104,
+    "allowed_cpus": "56-107,168-219",
+    "online": 112,
+    "online_cpus": "56-111,168-223"
+   }
+  },
+  "threads_per_core": 2,
+  "worker_process_scope": "inherited: the parent's CPU mask, memory nodes and memory policy, unchanged",
+  "worker_scratch": "allocated once per worker before the fill, reused by every launch (no allocation inside a timed interval)",
+  "workers": 208,
+  "workers_pinned": false
+ },
+ "cpu_meta": {
+  "bytes": "64424509440",
+  "fill_seconds": "0.644426",
+  "lines": "1006632960",
+  "madvise_hugepage": "ok",
+  "prefetch": "1",
+  "scratch_allocated": "before_fill_by_each_worker",
+  "scratch_words_per_worker": "2080",
+  "setup_seconds": "0.673248",
+  "threads": "208",
+  "words": "8"
+ },
+ "numa": {
+  "allowed_cpu_count": 208,
+  "allowed_cpus": "0-51,56-107,112-163,168-219",
+  "allowed_cpus_now": "0-51,56-107,112-163,168-219",
+  "mems_allowed_list": "0-1",
+  "mems_allowed_list_now": "0-1",
+  "mempolicy_now": "default",
+  "numa_bound": false,
+  "target_node": null,
+  "gpu_numa_node": null,
+  "program_binds": false,
+  "binding_verified": null
+ },
+ "node": "gpu-server",
+ "host_cpu_count_os": 224
+}

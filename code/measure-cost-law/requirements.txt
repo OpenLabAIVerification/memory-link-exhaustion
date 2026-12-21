@@ -1,0 +1,10 @@
+# Pinned versions installed by slurm/setup.sh into the virtual environment.
+# Python 3.9 to 3.12 (numpy 1.26.4 and cupy-cuda12x 13.3.0 have wheels for these).
+# setup.sh records what pip installed (pip freeze) next to the environment.
+cupy-cuda12x==13.3.0
+numpy==1.26.4
+nvidia-ml-py==12.560.30
+# NVRTC (the CUDA run-time compiler CuPy's RawModule uses), from NVIDIA's wheel: the GPU nodes need no CUDA
+# toolkit. 12.6 is the newest CUDA release CuPy 13.3.0 supports. Every process that imports CuPy loads this
+# library by absolute path first (mcl/nvrtc.py).
+nvidia-cuda-nvrtc-cu12==12.6.77

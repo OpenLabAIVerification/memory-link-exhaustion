@@ -1,0 +1,246 @@
+{
+ "program": "auditor",
+ "status": "ok",
+ "args": {
+  "any_interface": false,
+  "blocks_per_p": 4,
+  "challenges_per_block": 100,
+  "connect_timeout_s": 600.0,
+  "fanout": 64,
+  "gap_ms": 50.0,
+  "hello_timeout_s": 300.0,
+  "line_bytes": 64,
+  "nonce_seed": 136656,
+  "p_grid": [
+   "0",
+   "0.001",
+   "0.003",
+   "0.01",
+   "0.03",
+   "0.1"
+  ],
+  "ping_gap_ms": 10.0,
+  "ping_sizes": [
+   16,
+   32
+  ],
+  "pings": 2000,
+  "pings_after": 500,
+  "reply_timeout_s": 10.0,
+  "schedule_seed": 7,
+  "spin": false,
+  "tag": "b64-nu64"
+ },
+ "checks": {
+  "every_block_done": true,
+  "every_challenge_answered": true,
+  "every_ping_answered": true
+ },
+ "checks_ok": true,
+ "checks_status": "passed",
+ "session": "2aea101545b0c86a",
+ "spin": false,
+ "schedule": [
+  {
+   "block": 0,
+   "p": "0.001",
+   "repeat": 1
+  },
+  {
+   "block": 1,
+   "p": "0.03",
+   "repeat": 2
+  },
+  {
+   "block": 2,
+   "p": "0.1",
+   "repeat": 2
+  },
+  {
+   "block": 3,
+   "p": "0.01",
+   "repeat": 3
+  },
+  {
+   "block": 4,
+   "p": "0.001",
+   "repeat": 3
+  },
+  {
+   "block": 5,
+   "p": "0.01",
+   "repeat": 2
+  },
+  {
+   "block": 6,
+   "p": "0.1",
+   "repeat": 3
+  },
+  {
+   "block": 7,
+   "p": "0.1",
+   "repeat": 1
+  },
+  {
+   "block": 8,
+   "p": "0.001",
+   "repeat": 2
+  },
+  {
+   "block": 9,
+   "p": "0.03",
+   "repeat": 3
+  },
+  {
+   "block": 10,
+   "p": "0.01",
+   "repeat": 1
+  },
+  {
+   "block": 11,
+   "p": "0.03",
+   "repeat": 0
+  },
+  {
+   "block": 12,
+   "p": "0.003",
+   "repeat": 0
+  },
+  {
+   "block": 13,
+   "p": "0",
+   "repeat": 0
+  },
+  {
+   "block": 14,
+   "p": "0.003",
+   "repeat": 1
+  },
+  {
+   "block": 15,
+   "p": "0.003",
+   "repeat": 3
+  },
+  {
+   "block": 16,
+   "p": "0",
+   "repeat": 3
+  },
+  {
+   "block": 17,
+   "p": "0.03",
+   "repeat": 1
+  },
+  {
+   "block": 18,
+   "p": "0",
+   "repeat": 2
+  },
+  {
+   "block": 19,
+   "p": "0",
+   "repeat": 1
+  },
+  {
+   "block": 20,
+   "p": "0.1",
+   "repeat": 0
+  },
+  {
+   "block": 21,
+   "p": "0.01",
+   "repeat": 0
+  },
+  {
+   "block": 22,
+   "p": "0.001",
+   "repeat": 0
+  },
+  {
+   "block": 23,
+   "p": "0.003",
+   "repeat": 2
+  }
+ ],
+ "counts": {
+  "answers_received": 2400,
+  "blocks_done": 24,
+  "blocks_planned": 24,
+  "challenges_sent": 2400,
+  "pings_sent": 5000,
+  "pongs_received": 5000
+ },
+ "job_hello": {
+  "allowed_p": [
+   "0",
+   "0.001",
+   "0.003",
+   "0.01",
+   "0.03",
+   "0.1"
+  ],
+  "chains": 1024,
+  "data_seed": 1,
+  "fanout": 64,
+  "line_bytes": 64,
+  "lines_M": 1006632960,
+  "magic": "MCL-REMOTE",
+  "mono_ns": 3650571781394667,
+  "placement_seed": 7,
+  "proto": 1,
+  "rounds": 64,
+  "run_id": "remote-20261204T030152-gpu-server-j8541-b64-nu64",
+  "session": "2aea101545b0c86a",
+  "slow_route": "host",
+  "spin": false,
+  "wall_ns": 1796353340439194763
+ },
+ "job_bye": {
+  "counts": {
+   "blocks": 24,
+   "challenges": 2400,
+   "errors": 0,
+   "pings": 5000
+  },
+  "per_p": {
+   "0": 400,
+   "0.001": 400,
+   "0.003": 400,
+   "0.01": 400,
+   "0.03": 400,
+   "0.1": 400
+  }
+ },
+ "started": {
+  "monotonic_ns": 1801660912353181,
+  "note": "wall time is a label only; every interval here is monotonic",
+  "wall_iso": "2026-12-04T03:01:49+0000",
+  "wall_ns": 1796353309330305116
+ },
+ "ended": {
+  "monotonic_ns": 1801888201772547,
+  "wall_iso": "2026-12-04T03:05:36+0000",
+  "wall_ns": 1796353536619722471
+ },
+ "auditor_file_sha256": "249a92dccadb090c62547732245888f532f155d85e51e126c563d9529894c9ba",
+ "problems": [],
+ "proto": 1,
+ "same_node_as_job": false,
+ "python_version": [
+  3,
+  12,
+  3
+ ],
+ "connected_mono_ns": 1801692009857908,
+ "cpu": {
+  "cpu_share_of_one_core": 0.01981801153083106,
+  "max_rss_kib_or_bytes": 22400,
+  "max_rss_note": "ru_maxrss: kibibytes on Linux, bytes on macOS",
+  "note": "user + system CPU time of this process over the whole session, as a share of one core",
+  "process_cpu_seconds": 4.504425901,
+  "wall_seconds": 227.289498444
+ },
+ "token_used": true,
+ "node": "auditor-node-2",
+ "host_cpu_count_os": 28
+}

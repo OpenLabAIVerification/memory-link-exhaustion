@@ -1,0 +1,433 @@
+{
+ "program": "remote",
+ "run_id": "remote-20261204T083647-gpu-server-j8652-b64-nu8",
+ "start_time": "2026-12-04T08:36:47.772+00:00",
+ "end_time": "2026-12-04T08:39:36.049+00:00",
+ "status": "ok",
+ "args": {
+  "accept_timeout_s": 300.0,
+  "any_interface": false,
+  "block": 256,
+  "chains": 1024,
+  "device": 0,
+  "dry_run": false,
+  "fanout": 8,
+  "line_bytes": 64,
+  "loopback": false,
+  "loopback_blocks_per_p": 2,
+  "loopback_challenges": 5,
+  "loopback_pings": 200,
+  "max_session_s": 300.0,
+  "mode": "warp",
+  "numa_node": "near",
+  "p": [
+   "0",
+   "0.001",
+   "0.003",
+   "0.01",
+   "0.03",
+   "0.1"
+  ],
+  "peer_device": 1,
+  "placement_seed": 7,
+  "rendezvous_file": "<path>",
+  "rounds": 64,
+  "run_tag": "b64-nu8",
+  "seed": 1,
+  "size": 64424509440,
+  "slow_route": "host",
+  "spin": false,
+  "warmup": 5
+ },
+ "plan": {
+  "chains": 1024,
+  "connection": "listen",
+  "fanout": 8,
+  "host_pinned_bytes_max": 64424509440,
+  "k_lines": 524288,
+  "mode": "warp",
+  "p": [
+   "0",
+   "0.001",
+   "0.003",
+   "0.01",
+   "0.03",
+   "0.1"
+  ],
+  "place_key": "517660a675a2dedd",
+  "placement_seed": 7,
+  "region": {
+   "bytes_used": 64424509440,
+   "hbm_copy": true,
+   "host_mirror_bytes": 64424509440,
+   "line_bytes": 64,
+   "lines_M": 1006632960
+  },
+  "rounds": 64,
+  "seed": 1,
+  "spin": false,
+  "thresholds": {
+   "0": "0",
+   "0.001": "18446744073709551",
+   "0.003": "55340232221128654",
+   "0.01": "184467440737095516",
+   "0.03": "553402322211286548",
+   "0.1": "1844674407370955161"
+  },
+  "warmup": 5
+ },
+ "checks": {
+  "0": {
+   "answer_from_finals": "c6eae8e1b89ed59e",
+   "answer_gpu": "c6eae8e1b89ed59e",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    129,
+    275,
+    522,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.001": {
+   "answer_from_finals": "c6eae8e1b89ed59e",
+   "answer_gpu": "c6eae8e1b89ed59e",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    115,
+    173,
+    187,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.003": {
+   "answer_from_finals": "c6eae8e1b89ed59e",
+   "answer_gpu": "c6eae8e1b89ed59e",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    267,
+    487,
+    757,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.01": {
+   "answer_from_finals": "c6eae8e1b89ed59e",
+   "answer_gpu": "c6eae8e1b89ed59e",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    211,
+    483,
+    621,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.03": {
+   "answer_from_finals": "c6eae8e1b89ed59e",
+   "answer_gpu": "c6eae8e1b89ed59e",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    59,
+    523,
+    734,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.1": {
+   "answer_from_finals": "c6eae8e1b89ed59e",
+   "answer_gpu": "c6eae8e1b89ed59e",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    165,
+    535,
+    993,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "answer_independent_of_p": true
+ },
+ "checks_ok": true,
+ "checks_status": "passed",
+ "coverage": {
+  "data_rows": 2400,
+  "missing": [],
+  "requested": [
+   "p=0",
+   "p=0.001",
+   "p=0.003",
+   "p=0.01",
+   "p=0.03",
+   "p=0.1"
+  ],
+  "rows": {
+   "p=0": 400,
+   "p=0.001": 400,
+   "p=0.003": 400,
+   "p=0.01": 400,
+   "p=0.03": 400,
+   "p=0.1": 400
+  }
+ },
+ "git": {
+  "commit": "1738be560086ba59f3a38c62acefde37a2656c79",
+  "code_dir_dirty": false
+ },
+ "code_tree_sha256": "4ab9544e3c83fe49ab51ad4828ea454a66ba22537bab8af77968ef75c8d7350e",
+ "timing_constants": {
+  "hold_cycle_cap_per_ns": 8,
+  "hold_ns": 2000000,
+  "hold_valid_fraction": 0.5
+ },
+ "clock_policy": {
+  "mode": "observe only",
+  "note": "no clock, power limit or GPU setting is changed by this package; clocks, power, temperature and clock-event reasons are recorded by nvidia-smi queries at start and end and by NVML samples before and after every launch"
+ },
+ "realised_slow_lines": {
+  "0": {
+   "fraction": 0.0,
+   "slow_lines": 0
+  },
+  "0.001": {
+   "fraction": 0.0009988476832707724,
+   "slow_lines": 1005473
+  },
+  "0.003": {
+   "fraction": 0.003000221649805705,
+   "slow_lines": 3020122
+  },
+  "0.01": {
+   "fraction": 0.009998567899068196,
+   "slow_lines": 10064888
+  },
+  "0.03": {
+   "fraction": 0.030002505580584208,
+   "slow_lines": 30201511
+  },
+  "0.1": {
+   "fraction": 0.10000000695387522,
+   "slow_lines": 100663303
+  }
+ },
+ "regions": [
+  {
+   "alloc_seconds": 0.0074573690071702,
+   "bytes": 64424509440,
+   "fill_seconds": 0.06024936167523265,
+   "filled_by_device": 0,
+   "line_bytes": 64,
+   "lines": 1006632960,
+   "route": "hbm"
+  },
+  {
+   "alloc_seconds": 19.47351902909577,
+   "bytes": 64424509440,
+   "device_pointer_method": "cudaPointerGetAttributes.devicePointer",
+   "fill_seconds": 1.5306346178986132,
+   "filled_by_device": 0,
+   "host_numa": {
+    "basis": "the binding requested for this run and accepted: numactl --membind=0 set the memory policy before the program started, so before this buffer was allocated. This states the binding, not an observation of where the buffer's pages are; no page is counted",
+    "buffer": {
+     "bytes": 64424509440,
+     "start": "0x761240000000"
+    },
+    "placement": "bound",
+    "reason": null,
+    "snapshots": {
+     "entry": 0,
+     "file": "host_numa_snapshots.json",
+     "label": "diagnostic only: two non-atomic snapshots, not evidence of the placement"
+    },
+    "target_node": 0
+   },
+   "host_pointer": "0x761240000000",
+   "line_bytes": 64,
+   "lines": 1006632960,
+   "pinned_bytes": 64424509440,
+   "route": "host"
+  }
+ ],
+ "numa": {
+  "allowed_cpu_count": 208,
+  "allowed_cpus": "0-51,56-107,112-163,168-219",
+  "allowed_cpus_now": "0-51,112-163",
+  "mems_allowed_list": "0-1",
+  "mems_allowed_list_now": "0-1",
+  "mempolicy_now": "bind:0",
+  "numa_bound": true,
+  "target_node": 0,
+  "gpu_numa_node": 0,
+  "program_binds": true,
+  "binding_verified": true
+ },
+ "gpus": [
+  {
+   "canMapHostMemory": 1,
+   "clockRate": 1980000,
+   "device_index": 0,
+   "directManagedMemAccessFromHost": 0,
+   "l2CacheSize": 52428800,
+   "major": 9,
+   "maxThreadsPerMultiProcessor": 2048,
+   "mem_free_at_start": 84458733568,
+   "mem_total": 85017493504,
+   "memoryBusWidth": 5120,
+   "memoryClockRate": 2619000,
+   "minor": 0,
+   "multiProcessorCount": 132,
+   "name": "NVIDIA H100 80GB HBM3",
+   "pageableMemoryAccess": 0,
+   "pageableMemoryAccessUsesHostPageTables": 0,
+   "pciBusID": 27,
+   "pciDeviceID": 0,
+   "pciDomainID": 0,
+   "pci_bus_id": "gpu0",
+   "persistingL2CacheMaxSize": 32768000,
+   "regsPerMultiprocessor": 65536,
+   "sharedMemPerMultiprocessor": 233472,
+   "totalGlobalMem": 85017493504,
+   "unifiedAddressing": 1,
+   "uuid": "gpu0"
+  }
+ ],
+ "session": {
+  "auditor_plan": {
+   "blocks_per_p": 4,
+   "challenges_per_block": 100,
+   "p_grid": [
+    "0",
+    "0.001",
+    "0.003",
+    "0.01",
+    "0.03",
+    "0.1"
+   ],
+   "ping_sizes": [
+    16,
+    32
+   ],
+   "pings": 500,
+   "pings_after": 0
+  },
+  "auditor_session_id": "96adb51a96069f7f",
+  "clock": {
+   "kernel_clocksource": "tsc",
+   "kernel_clocksources_available": "tsc hpet acpi_pm",
+   "monotonic": {
+    "adjustable": false,
+    "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+    "monotonic": true,
+    "resolution_s": 1e-09
+   },
+   "note": "every interval is time.monotonic_ns() (CLOCK_MONOTONIC on Linux, driven by the kernel clock source named here); the wall clock is a label only",
+   "perf_counter": {
+    "adjustable": false,
+    "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+    "monotonic": true,
+    "resolution_s": 1e-09
+   },
+   "time": {
+    "adjustable": true,
+    "implementation": "clock_gettime(CLOCK_REALTIME)",
+    "monotonic": false,
+    "resolution_s": 1e-09
+   }
+  },
+  "counts": {
+   "blocks": 24,
+   "challenges": 2400,
+   "errors": 0,
+   "pings": 1000
+  },
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8480CL",
+  "direction": "listen",
+  "ended": {
+   "monotonic_ns": 3670801244850317,
+   "wall_ns": 1796373569902648761
+  },
+  "listener_closed_mono_ns": 3670664991023867,
+  "listening": "<address>:21335",
+  "per_p": {
+   "0": 400,
+   "0.001": 400,
+   "0.003": 400,
+   "0.01": 400,
+   "0.03": 400,
+   "0.1": 400
+  },
+  "planned_per_p": {
+   "0": 400,
+   "0.001": 400,
+   "0.003": 400,
+   "0.01": 400,
+   "0.03": 400,
+   "0.1": 400
+  },
+  "port": 21335,
+  "port_choice": "auto",
+  "ports_tried": 1,
+  "problems": [],
+  "rejected_connections": 0,
+  "rendezvous_file": "<path>",
+  "slow_reads_total_all_challenges": 30198906,
+  "slow_route": "host",
+  "spin": false,
+  "started": {
+   "monotonic_ns": 3670664996198293,
+   "wall_ns": 1796373433653996667
+  },
+  "status": "ok",
+  "token_required": true
+ },
+ "spin": false,
+ "versions": {
+  "cuda_driver": 13000,
+  "cuda_runtime": 12060,
+  "cupy": "13.3.0",
+  "numpy": "1.26.4",
+  "nvrtc": [
+   12,
+   6
+  ],
+  "pynvml": "present"
+ },
+ "gpu_labels": [
+  "gpu0"
+ ],
+ "node": "gpu-server",
+ "host_cpu_count_os": 224
+}

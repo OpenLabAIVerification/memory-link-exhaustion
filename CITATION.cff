@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or these records, please cite the paper. The code is under the Apache License 2.0 (LICENSE); the records, tables and text are under CC BY 4.0 (LICENSE-data)."
+title: "Memory and link exhaustion: code and measurements"
+type: software
+authors:
+  - family-names: Zanolini
+    given-names: Luca
+  - family-names: Berrang
+    given-names: Pascal
+  - family-names: Tee
+    given-names: Wayne
+  - family-names: Crapis
+    given-names: Davide
+preferred-citation:
+  type: article
+  title: "Resource Accounting for AI Verification: A Model of Memory and Link Exhaustion"
+  authors:
+    - family-names: Zanolini
+      given-names: Luca
+    - family-names: Berrang
+      given-names: Pascal
+    - family-names: Tee
+      given-names: Wayne
+    - family-names: Crapis
+      given-names: Davide
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.25954"
+  doi: 10.48550/arXiv.2612.25954
+  url: "https://arxiv.org/abs/2612.25954"

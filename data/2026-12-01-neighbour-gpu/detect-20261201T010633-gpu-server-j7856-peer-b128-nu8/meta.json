@@ -1,0 +1,629 @@
+{
+ "program": "detect",
+ "run_id": "detect-20261201T010633-gpu-server-j7856-peer-b128-nu8",
+ "start_time": "2026-12-01T01:06:33.237+00:00",
+ "end_time": "2026-12-01T01:06:38.041+00:00",
+ "status": "ok",
+ "args": {
+  "block": 256,
+  "chains": 1024,
+  "device": 0,
+  "dry_run": false,
+  "fanout": 8,
+  "line_bytes": 128,
+  "mode": "warp",
+  "numa_node": "near",
+  "order_seed": 12345,
+  "p": [
+   "0",
+   "0.001",
+   "0.003",
+   "0.01",
+   "0.03",
+   "0.1",
+   "0.2",
+   "0.3",
+   "0.5",
+   "0.9"
+  ],
+  "peer_device": 1,
+  "placement_seed": 7,
+  "reps": 100,
+  "rounds": 64,
+  "run_tag": "peer-b128-nu8",
+  "seed": 1,
+  "size": 64424509440,
+  "slow_route": "peer",
+  "timings": [
+   "service",
+   "response"
+  ],
+  "warmup": 3
+ },
+ "plan": {
+  "chains": 1024,
+  "fanout": 8,
+  "host_pinned_bytes_max": 0,
+  "k_lines": 524288,
+  "launches": 2060,
+  "mode": "warp",
+  "p": [
+   "0",
+   "0.001",
+   "0.003",
+   "0.01",
+   "0.03",
+   "0.1",
+   "0.2",
+   "0.3",
+   "0.5",
+   "0.9"
+  ],
+  "peer_device": 1,
+  "place_key": "517660a675a2dedd",
+  "placement_seed": 7,
+  "region": {
+   "bytes_used": 64424509440,
+   "hbm_copy": true,
+   "host_mirror_bytes": 0,
+   "line_bytes": 128,
+   "lines_M": 503316480,
+   "peer_mirror_bytes": 64424509440
+  },
+  "reps": 100,
+  "rounds": 64,
+  "seed": 1,
+  "slow_route": "peer",
+  "thresholds": {
+   "0": "0",
+   "0.001": "18446744073709551",
+   "0.003": "55340232221128654",
+   "0.01": "184467440737095516",
+   "0.03": "553402322211286548",
+   "0.1": "1844674407370955161",
+   "0.2": "3689348814741910323",
+   "0.3": "5534023222112865484",
+   "0.5": "9223372036854775808",
+   "0.9": "16602069666338596454"
+  },
+  "timings": [
+   "service",
+   "response"
+  ],
+  "warmup": 3
+ },
+ "checks": {
+  "0": {
+   "answer_from_finals": "f6f2110c2e726d86",
+   "answer_gpu": "f6f2110c2e726d86",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    129,
+    275,
+    522,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.001": {
+   "answer_from_finals": "f6f2110c2e726d86",
+   "answer_gpu": "f6f2110c2e726d86",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    115,
+    173,
+    187,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.003": {
+   "answer_from_finals": "f6f2110c2e726d86",
+   "answer_gpu": "f6f2110c2e726d86",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    267,
+    487,
+    757,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.01": {
+   "answer_from_finals": "f6f2110c2e726d86",
+   "answer_gpu": "f6f2110c2e726d86",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    211,
+    483,
+    621,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.03": {
+   "answer_from_finals": "f6f2110c2e726d86",
+   "answer_gpu": "f6f2110c2e726d86",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    59,
+    523,
+    734,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.1": {
+   "answer_from_finals": "f6f2110c2e726d86",
+   "answer_gpu": "f6f2110c2e726d86",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    165,
+    535,
+    993,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.2": {
+   "answer_from_finals": "f6f2110c2e726d86",
+   "answer_gpu": "f6f2110c2e726d86",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    308,
+    663,
+    808,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.3": {
+   "answer_from_finals": "f6f2110c2e726d86",
+   "answer_gpu": "f6f2110c2e726d86",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    464,
+    758,
+    768,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.5": {
+   "answer_from_finals": "f6f2110c2e726d86",
+   "answer_gpu": "f6f2110c2e726d86",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    547,
+    764,
+    948,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "0.9": {
+   "answer_from_finals": "f6f2110c2e726d86",
+   "answer_gpu": "f6f2110c2e726d86",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    66,
+    878,
+    988,
+    1023
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "answer_independent_of_p": true
+ },
+ "checks_ok": true,
+ "checks_status": "passed",
+ "coverage": {
+  "data_rows": 2000,
+  "missing": [],
+  "requested": [
+   "p=0/service",
+   "p=0/response",
+   "p=0.001/service",
+   "p=0.001/response",
+   "p=0.003/service",
+   "p=0.003/response",
+   "p=0.01/service",
+   "p=0.01/response",
+   "p=0.03/service",
+   "p=0.03/response",
+   "p=0.1/service",
+   "p=0.1/response",
+   "p=0.2/service",
+   "p=0.2/response",
+   "p=0.3/service",
+   "p=0.3/response",
+   "p=0.5/service",
+   "p=0.5/response",
+   "p=0.9/service",
+   "p=0.9/response"
+  ],
+  "rows": {
+   "p=0.001/response": 100,
+   "p=0.001/service": 100,
+   "p=0.003/response": 100,
+   "p=0.003/service": 100,
+   "p=0.01/response": 100,
+   "p=0.01/service": 100,
+   "p=0.03/response": 100,
+   "p=0.03/service": 100,
+   "p=0.1/response": 100,
+   "p=0.1/service": 100,
+   "p=0.2/response": 100,
+   "p=0.2/service": 100,
+   "p=0.3/response": 100,
+   "p=0.3/service": 100,
+   "p=0.5/response": 100,
+   "p=0.5/service": 100,
+   "p=0.9/response": 100,
+   "p=0.9/service": 100,
+   "p=0/response": 100,
+   "p=0/service": 100
+  }
+ },
+ "support": {
+  "enforced": true,
+  "insufficient": [],
+  "items": {
+   "p=0.001/response": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.001/service": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.003/response": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.003/service": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.01/response": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.01/service": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.03/response": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.03/service": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.1/response": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.1/service": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.2/response": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.2/service": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.3/response": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.3/service": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.5/response": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.5/service": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.9/response": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0.9/service": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0/response": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   },
+   "p=0/service": {
+    "lost": 0,
+    "planned": 100,
+    "valid": 100
+   }
+  },
+  "max_loss_fraction": 0.05,
+  "min_valid": 80,
+  "needed_per_item": 95,
+  "planned_per_item": 100
+ },
+ "git": {
+  "commit": "ced044a345a0bc8ba57bacea1cbcb3e526e3268b",
+  "code_dir_dirty": false
+ },
+ "code_tree_sha256": "112164718376512d156be74a1ce363561dbc4f0fcc6023f8980ca0762b4aefd6",
+ "timing_constants": {
+  "hold_cycle_cap_per_ns": 8,
+  "hold_ns": 2000000,
+  "hold_valid_fraction": 0.5
+ },
+ "clock_policy": {
+  "mode": "observe only",
+  "note": "no clock, power limit or GPU setting is changed by this package; clocks, power, temperature and clock-event reasons are recorded by nvidia-smi queries at start and end and by NVML samples before and after every launch"
+ },
+ "realised_slow_lines": {
+  "0": {
+   "fraction": 0.0,
+   "slow_lines": 0
+  },
+  "0.001": {
+   "fraction": 0.0009986817836761474,
+   "slow_lines": 502653
+  },
+  "0.003": {
+   "fraction": 0.002998193105061849,
+   "slow_lines": 1509040
+  },
+  "0.01": {
+   "fraction": 0.009998675187428792,
+   "slow_lines": 5032498
+  },
+  "0.03": {
+   "fraction": 0.030010322729746502,
+   "slow_lines": 15104690
+  },
+  "0.1": {
+   "fraction": 0.1000008742014567,
+   "slow_lines": 50332088
+  },
+  "0.2": {
+   "fraction": 0.20000970363616943,
+   "slow_lines": 100668180
+  },
+  "0.3": {
+   "fraction": 0.30000779827435814,
+   "slow_lines": 150998869
+  },
+  "0.5": {
+   "fraction": 0.5000146905581156,
+   "slow_lines": 251665634
+  },
+  "0.9": {
+   "fraction": 0.9000140329202017,
+   "slow_lines": 452991895
+  }
+ },
+ "regions": [
+  {
+   "alloc_seconds": 0.0045523070730268955,
+   "bytes": 64424509440,
+   "fill_seconds": 0.040667410008609295,
+   "filled_by_device": 0,
+   "line_bytes": 128,
+   "lines": 503316480,
+   "route": "hbm"
+  },
+  {
+   "alloc_seconds": 0.013360208831727505,
+   "bytes": 64424509440,
+   "fill_seconds": 0.02090663928538561,
+   "filled_by_device": 1,
+   "line_bytes": 128,
+   "lines": 503316480,
+   "peer_device": 1,
+   "peer_uuid": "gpu3",
+   "route": "peer"
+  }
+ ],
+ "numa": {
+  "allowed_cpu_count": 8,
+  "allowed_cpus": "56-59,168-171",
+  "allowed_cpus_now": "56-59,168-171",
+  "mems_allowed_list": "0-1",
+  "mems_allowed_list_now": "0-1",
+  "mempolicy_now": "bind:1",
+  "numa_bound": true,
+  "target_node": 1,
+  "gpu_numa_node": 1,
+  "program_binds": true,
+  "binding_verified": true
+ },
+ "gpus": [
+  {
+   "canMapHostMemory": 1,
+   "clockRate": 1980000,
+   "device_index": 0,
+   "directManagedMemAccessFromHost": 0,
+   "l2CacheSize": 52428800,
+   "major": 9,
+   "maxThreadsPerMultiProcessor": 2048,
+   "mem_free_at_start": 84460830720,
+   "mem_total": 85017493504,
+   "memoryBusWidth": 5120,
+   "memoryClockRate": 2619000,
+   "minor": 0,
+   "multiProcessorCount": 132,
+   "name": "NVIDIA H100 80GB HBM3",
+   "pageableMemoryAccess": 0,
+   "pageableMemoryAccessUsesHostPageTables": 0,
+   "pciBusID": 157,
+   "pciDeviceID": 0,
+   "pciDomainID": 0,
+   "pci_bus_id": "gpu2",
+   "persistingL2CacheMaxSize": 32768000,
+   "regsPerMultiprocessor": 65536,
+   "sharedMemPerMultiprocessor": 233472,
+   "totalGlobalMem": 85017493504,
+   "unifiedAddressing": 1,
+   "uuid": "gpu2"
+  },
+  {
+   "canMapHostMemory": 1,
+   "clockRate": 1980000,
+   "device_index": 1,
+   "directManagedMemAccessFromHost": 0,
+   "l2CacheSize": 52428800,
+   "major": 9,
+   "maxThreadsPerMultiProcessor": 2048,
+   "mem_free_at_start": 84460830720,
+   "mem_total": 85017493504,
+   "memoryBusWidth": 5120,
+   "memoryClockRate": 2619000,
+   "minor": 0,
+   "multiProcessorCount": 132,
+   "name": "NVIDIA H100 80GB HBM3",
+   "pageableMemoryAccess": 0,
+   "pageableMemoryAccessUsesHostPageTables": 0,
+   "pciBusID": 195,
+   "pciDeviceID": 0,
+   "pciDomainID": 0,
+   "pci_bus_id": "gpu3",
+   "persistingL2CacheMaxSize": 32768000,
+   "regsPerMultiprocessor": 65536,
+   "sharedMemPerMultiprocessor": 233472,
+   "totalGlobalMem": 85017493504,
+   "unifiedAddressing": 1,
+   "uuid": "gpu3"
+  }
+ ],
+ "slow_route": {
+  "clock_samples": "NVML samples of both GPUs before and after every launch (results.csv: sm_mhz_*, ... for the measuring GPU, peer_sm_mhz_*, ... for the peer GPU)",
+  "host_mirror_allocated": false,
+  "measuring_device": 0,
+  "measuring_uuid": "gpu2",
+  "path_between": {
+   "cmd": "nvidia-smi topo -p -i gpu2,gpu3",
+   "out": "Device 0 is connected to device 1 by way of an on-CPU interconnect between PCIe host bridges.\n\n",
+   "rc": 0
+  },
+  "path_note": "nvidia-smi topo -p for this pair; which fabric served the reads was not observed",
+  "peer_access_enabled_before_any_launch": true,
+  "peer_device": 1,
+  "peer_gpu_otherwise_idle": {
+   "best_case_supported": true,
+   "checked_by": "nvidia-smi --query-compute-apps before the mirror is allocated (one sample, not monitoring)",
+   "claim_under_test": "the peer GPU runs nothing else during this run (the adversary's best case: a neighbour in a real attack may be busy); only the one sample below is evidence, and only for that instant",
+   "compute_apps_before_allocation": {
+    "cmd": "nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv -i gpu3",
+    "out": "pid, process_name, used_gpu_memory [MiB]\n400745, <path>, 522 MiB\n",
+    "rc": 0
+   },
+   "error": null,
+   "foreign_pids": [],
+   "listed_pids": [
+    400745
+   ],
+   "observed_at": "2026-12-01T01:06:34.548+00:00",
+   "scope": "the peer GPU only (nvidia-smi -i <its UUID or PCI bus id>); no node-wide query; one instant",
+   "state": "only_this_process_listed",
+   "this_process_pid": 400745
+  },
+  "peer_uuid": "gpu3",
+  "route": "peer"
+ },
+ "versions": {
+  "cuda_driver": 13000,
+  "cuda_runtime": 12060,
+  "cupy": "13.3.0",
+  "numpy": "1.26.4",
+  "nvrtc": [
+   12,
+   6
+  ],
+  "pynvml": "present"
+ },
+ "gpu_labels": [
+  "gpu2",
+  "gpu3"
+ ],
+ "node": "gpu-server",
+ "host_cpu_count_os": 224
+}

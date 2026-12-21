@@ -1,0 +1,1121 @@
+{
+ "program": "throughput",
+ "run_id": "throughput-20261129T001956-gpu-server-j7827",
+ "start_time": "2026-11-29T00:19:56.536+00:00",
+ "end_time": "2026-11-29T00:21:22.718+00:00",
+ "status": "ok",
+ "args": {
+  "block": 256,
+  "concurrency": [
+   1,
+   32,
+   256,
+   1024,
+   4096,
+   16384,
+   65536,
+   262144,
+   1048576
+  ],
+  "cpu_groups": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "cpu_prefetch": 1,
+  "cpu_target_reads": 16777216,
+  "cpu_threads": 0,
+  "device": 0,
+  "dry_run": false,
+  "fanout": 1,
+  "line_bytes": 128,
+  "max_rounds": 65536,
+  "min_rounds": 8,
+  "numa_node": "near",
+  "order_seed": 12345,
+  "peer_device": 1,
+  "reps": 3,
+  "routes": [
+   "hbm",
+   "host",
+   "peer"
+  ],
+  "run_tag": "",
+  "seed": 1,
+  "sizes": [
+   64424509440
+  ],
+  "target_reads": 16777216,
+  "warmup": 1
+ },
+ "plan": {
+  "cpu_configs": [
+   {
+    "chains": 32,
+    "group": 1,
+    "rounds": 65536
+   },
+   {
+    "chains": 64,
+    "group": 2,
+    "rounds": 65536
+   },
+   {
+    "chains": 128,
+    "group": 4,
+    "rounds": 65536
+   },
+   {
+    "chains": 256,
+    "group": 8,
+    "rounds": 65536
+   },
+   {
+    "chains": 512,
+    "group": 16,
+    "rounds": 32768
+   },
+   {
+    "chains": 1024,
+    "group": 32,
+    "rounds": 16384
+   },
+   {
+    "chains": 2048,
+    "group": 64,
+    "rounds": 8192
+   }
+  ],
+  "cpu_prefetch": 1,
+  "cpu_threads": 32,
+  "fanout": 1,
+  "gpu_configs": [
+   {
+    "chains": 1,
+    "rounds": 65536
+   },
+   {
+    "chains": 32,
+    "rounds": 65536
+   },
+   {
+    "chains": 256,
+    "rounds": 65536
+   },
+   {
+    "chains": 1024,
+    "rounds": 16384
+   },
+   {
+    "chains": 4096,
+    "rounds": 4096
+   },
+   {
+    "chains": 16384,
+    "rounds": 1024
+   },
+   {
+    "chains": 65536,
+    "rounds": 256
+   },
+   {
+    "chains": 262144,
+    "rounds": 64
+   },
+   {
+    "chains": 1048576,
+    "rounds": 16
+   }
+  ],
+  "host_pinned_bytes_max": 64424509440,
+  "launches": 108,
+  "line_bytes": 128,
+  "reps": 3,
+  "requested": [
+   "hbm/60GiB/c=1",
+   "hbm/60GiB/c=32",
+   "hbm/60GiB/c=256",
+   "hbm/60GiB/c=1024",
+   "hbm/60GiB/c=4096",
+   "hbm/60GiB/c=16384",
+   "hbm/60GiB/c=65536",
+   "hbm/60GiB/c=262144",
+   "hbm/60GiB/c=1048576",
+   "host/60GiB/c=1",
+   "host/60GiB/c=32",
+   "host/60GiB/c=256",
+   "host/60GiB/c=1024",
+   "host/60GiB/c=4096",
+   "host/60GiB/c=16384",
+   "host/60GiB/c=65536",
+   "host/60GiB/c=262144",
+   "host/60GiB/c=1048576",
+   "peer/60GiB/c=1",
+   "peer/60GiB/c=32",
+   "peer/60GiB/c=256",
+   "peer/60GiB/c=1024",
+   "peer/60GiB/c=4096",
+   "peer/60GiB/c=16384",
+   "peer/60GiB/c=65536",
+   "peer/60GiB/c=262144",
+   "peer/60GiB/c=1048576"
+  ],
+  "routes": [
+   "hbm",
+   "host",
+   "peer"
+  ],
+  "seed": 1,
+  "sizes": [
+   "60GiB"
+  ],
+  "warmup": 1
+ },
+ "checks": {
+  "hbm/64424509440": {
+   "answer_from_finals": "e37d32ce86ee6d0c",
+   "answer_gpu": "e37d32ce86ee6d0c",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    8,
+    17,
+    32,
+    63
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "hbm/64424509440/c=1": {
+   "answer_from_finals": "ddae299be7c84e83",
+   "answer_gpu": "ddae299be7c84e83",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1,
+   "chains_checked": [
+    0
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 65536
+  },
+  "hbm/64424509440/c=1024": {
+   "answer_from_finals": "5d458c6c8a36ef16",
+   "answer_gpu": "5d458c6c8a36ef16",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1024,
+   "chains_checked": [
+    0,
+    211,
+    483,
+    621,
+    1023
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 16384
+  },
+  "hbm/64424509440/c=1048576": {
+   "answer_from_finals": "aa3c40d153189134",
+   "answer_gpu": "aa3c40d153189134",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1048576,
+   "chains_checked": [
+    0,
+    560221,
+    782891,
+    970996,
+    1048575
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 16
+  },
+  "hbm/64424509440/c=16384": {
+   "answer_from_finals": "e80d746369e37c54",
+   "answer_gpu": "e80d746369e37c54",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 16384,
+   "chains_checked": [
+    0,
+    2640,
+    8572,
+    15893,
+    16383
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 1024
+  },
+  "hbm/64424509440/c=256": {
+   "answer_from_finals": "bc2876753c787b28",
+   "answer_gpu": "bc2876753c787b28",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 256,
+   "chains_checked": [
+    0,
+    66,
+    121,
+    189,
+    255
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 65536
+  },
+  "hbm/64424509440/c=262144": {
+   "answer_from_finals": "4ff7adedae45d160",
+   "answer_gpu": "4ff7adedae45d160",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 262144,
+   "chains_checked": [
+    0,
+    118859,
+    194202,
+    196801,
+    262143
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "hbm/64424509440/c=32": {
+   "answer_from_finals": "306f2ca7e0ebb3b8",
+   "answer_gpu": "306f2ca7e0ebb3b8",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 32,
+   "chains_checked": [
+    0,
+    3,
+    5,
+    31
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 65536
+  },
+  "hbm/64424509440/c=4096": {
+   "answer_from_finals": "eeb2b6d72871cc99",
+   "answer_gpu": "eeb2b6d72871cc99",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 4096,
+   "chains_checked": [
+    0,
+    237,
+    2092,
+    2937,
+    4095
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 4096
+  },
+  "hbm/64424509440/c=65536": {
+   "answer_from_finals": "a8fb60612fa16890",
+   "answer_gpu": "a8fb60612fa16890",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 65536,
+   "chains_checked": [
+    0,
+    19772,
+    42445,
+    51750,
+    65535
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 256
+  },
+  "host/64424509440": {
+   "answer_from_finals": "e37d32ce86ee6d0c",
+   "answer_gpu": "e37d32ce86ee6d0c",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    8,
+    17,
+    32,
+    63
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "host/64424509440/c=1": {
+   "answer_from_finals": "ddae299be7c84e83",
+   "answer_gpu": "ddae299be7c84e83",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1,
+   "chains_checked": [
+    0
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 65536
+  },
+  "host/64424509440/c=1024": {
+   "answer_from_finals": "5d458c6c8a36ef16",
+   "answer_gpu": "5d458c6c8a36ef16",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1024,
+   "chains_checked": [
+    0,
+    211,
+    483,
+    621,
+    1023
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 16384
+  },
+  "host/64424509440/c=1048576": {
+   "answer_from_finals": "aa3c40d153189134",
+   "answer_gpu": "aa3c40d153189134",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1048576,
+   "chains_checked": [
+    0,
+    560221,
+    782891,
+    970996,
+    1048575
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 16
+  },
+  "host/64424509440/c=16384": {
+   "answer_from_finals": "e80d746369e37c54",
+   "answer_gpu": "e80d746369e37c54",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 16384,
+   "chains_checked": [
+    0,
+    2640,
+    8572,
+    15893,
+    16383
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 1024
+  },
+  "host/64424509440/c=256": {
+   "answer_from_finals": "bc2876753c787b28",
+   "answer_gpu": "bc2876753c787b28",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 256,
+   "chains_checked": [
+    0,
+    66,
+    121,
+    189,
+    255
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 65536
+  },
+  "host/64424509440/c=262144": {
+   "answer_from_finals": "4ff7adedae45d160",
+   "answer_gpu": "4ff7adedae45d160",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 262144,
+   "chains_checked": [
+    0,
+    118859,
+    194202,
+    196801,
+    262143
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "host/64424509440/c=32": {
+   "answer_from_finals": "306f2ca7e0ebb3b8",
+   "answer_gpu": "306f2ca7e0ebb3b8",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 32,
+   "chains_checked": [
+    0,
+    3,
+    5,
+    31
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 65536
+  },
+  "host/64424509440/c=4096": {
+   "answer_from_finals": "eeb2b6d72871cc99",
+   "answer_gpu": "eeb2b6d72871cc99",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 4096,
+   "chains_checked": [
+    0,
+    237,
+    2092,
+    2937,
+    4095
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 4096
+  },
+  "host/64424509440/c=65536": {
+   "answer_from_finals": "a8fb60612fa16890",
+   "answer_gpu": "a8fb60612fa16890",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 65536,
+   "chains_checked": [
+    0,
+    19772,
+    42445,
+    51750,
+    65535
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 256
+  },
+  "peer/64424509440": {
+   "answer_from_finals": "e37d32ce86ee6d0c",
+   "answer_gpu": "e37d32ce86ee6d0c",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains_checked": [
+    0,
+    8,
+    17,
+    32,
+    63
+   ],
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true
+  },
+  "peer/64424509440/c=1": {
+   "answer_from_finals": "ddae299be7c84e83",
+   "answer_gpu": "ddae299be7c84e83",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1,
+   "chains_checked": [
+    0
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 65536
+  },
+  "peer/64424509440/c=1024": {
+   "answer_from_finals": "5d458c6c8a36ef16",
+   "answer_gpu": "5d458c6c8a36ef16",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1024,
+   "chains_checked": [
+    0,
+    211,
+    483,
+    621,
+    1023
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 16384
+  },
+  "peer/64424509440/c=1048576": {
+   "answer_from_finals": "aa3c40d153189134",
+   "answer_gpu": "aa3c40d153189134",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 1048576,
+   "chains_checked": [
+    0,
+    560221,
+    782891,
+    970996,
+    1048575
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 16
+  },
+  "peer/64424509440/c=16384": {
+   "answer_from_finals": "e80d746369e37c54",
+   "answer_gpu": "e80d746369e37c54",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 16384,
+   "chains_checked": [
+    0,
+    2640,
+    8572,
+    15893,
+    16383
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 1024
+  },
+  "peer/64424509440/c=256": {
+   "answer_from_finals": "bc2876753c787b28",
+   "answer_gpu": "bc2876753c787b28",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 256,
+   "chains_checked": [
+    0,
+    66,
+    121,
+    189,
+    255
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 65536
+  },
+  "peer/64424509440/c=262144": {
+   "answer_from_finals": "4ff7adedae45d160",
+   "answer_gpu": "4ff7adedae45d160",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 262144,
+   "chains_checked": [
+    0,
+    118859,
+    194202,
+    196801,
+    262143
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 64
+  },
+  "peer/64424509440/c=32": {
+   "answer_from_finals": "306f2ca7e0ebb3b8",
+   "answer_gpu": "306f2ca7e0ebb3b8",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 32,
+   "chains_checked": [
+    0,
+    3,
+    5,
+    31
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 65536
+  },
+  "peer/64424509440/c=4096": {
+   "answer_from_finals": "eeb2b6d72871cc99",
+   "answer_gpu": "eeb2b6d72871cc99",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 4096,
+   "chains_checked": [
+    0,
+    237,
+    2092,
+    2937,
+    4095
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 4096
+  },
+  "peer/64424509440/c=65536": {
+   "answer_from_finals": "a8fb60612fa16890",
+   "answer_gpu": "a8fb60612fa16890",
+   "answer_kernel_ok": true,
+   "chain_mismatches": [],
+   "chains": 65536,
+   "chains_checked": [
+    0,
+    19772,
+    42445,
+    51750,
+    65535
+   ],
+   "fanout": 1,
+   "hold_ok": 1,
+   "nonce": "ce23a8e9842319c5",
+   "nonce_index": "CHECK (2^64-1)",
+   "ok": true,
+   "rounds": 256
+  }
+ },
+ "checks_ok": true,
+ "checks_status": "passed",
+ "coverage": {
+  "data_rows": 81,
+  "missing": [],
+  "requested": [
+   "hbm/60GiB/c=1",
+   "hbm/60GiB/c=32",
+   "hbm/60GiB/c=256",
+   "hbm/60GiB/c=1024",
+   "hbm/60GiB/c=4096",
+   "hbm/60GiB/c=16384",
+   "hbm/60GiB/c=65536",
+   "hbm/60GiB/c=262144",
+   "hbm/60GiB/c=1048576",
+   "host/60GiB/c=1",
+   "host/60GiB/c=32",
+   "host/60GiB/c=256",
+   "host/60GiB/c=1024",
+   "host/60GiB/c=4096",
+   "host/60GiB/c=16384",
+   "host/60GiB/c=65536",
+   "host/60GiB/c=262144",
+   "host/60GiB/c=1048576",
+   "peer/60GiB/c=1",
+   "peer/60GiB/c=32",
+   "peer/60GiB/c=256",
+   "peer/60GiB/c=1024",
+   "peer/60GiB/c=4096",
+   "peer/60GiB/c=16384",
+   "peer/60GiB/c=65536",
+   "peer/60GiB/c=262144",
+   "peer/60GiB/c=1048576"
+  ],
+  "rows": {
+   "hbm/60GiB/c=1": 3,
+   "hbm/60GiB/c=1024": 3,
+   "hbm/60GiB/c=1048576": 3,
+   "hbm/60GiB/c=16384": 3,
+   "hbm/60GiB/c=256": 3,
+   "hbm/60GiB/c=262144": 3,
+   "hbm/60GiB/c=32": 3,
+   "hbm/60GiB/c=4096": 3,
+   "hbm/60GiB/c=65536": 3,
+   "host/60GiB/c=1": 3,
+   "host/60GiB/c=1024": 3,
+   "host/60GiB/c=1048576": 3,
+   "host/60GiB/c=16384": 3,
+   "host/60GiB/c=256": 3,
+   "host/60GiB/c=262144": 3,
+   "host/60GiB/c=32": 3,
+   "host/60GiB/c=4096": 3,
+   "host/60GiB/c=65536": 3,
+   "peer/60GiB/c=1": 3,
+   "peer/60GiB/c=1024": 3,
+   "peer/60GiB/c=1048576": 3,
+   "peer/60GiB/c=16384": 3,
+   "peer/60GiB/c=256": 3,
+   "peer/60GiB/c=262144": 3,
+   "peer/60GiB/c=32": 3,
+   "peer/60GiB/c=4096": 3,
+   "peer/60GiB/c=65536": 3
+  }
+ },
+ "support": {
+  "enforced": true,
+  "insufficient": [],
+  "items": {
+   "hbm/60GiB/c=1": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "hbm/60GiB/c=1024": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "hbm/60GiB/c=1048576": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "hbm/60GiB/c=16384": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "hbm/60GiB/c=256": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "hbm/60GiB/c=262144": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "hbm/60GiB/c=32": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "hbm/60GiB/c=4096": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "hbm/60GiB/c=65536": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "host/60GiB/c=1": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "host/60GiB/c=1024": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "host/60GiB/c=1048576": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "host/60GiB/c=16384": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "host/60GiB/c=256": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "host/60GiB/c=262144": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "host/60GiB/c=32": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "host/60GiB/c=4096": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "host/60GiB/c=65536": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "peer/60GiB/c=1": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "peer/60GiB/c=1024": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "peer/60GiB/c=1048576": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "peer/60GiB/c=16384": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "peer/60GiB/c=256": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "peer/60GiB/c=262144": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "peer/60GiB/c=32": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "peer/60GiB/c=4096": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   },
+   "peer/60GiB/c=65536": {
+    "lost": 0,
+    "planned": 3,
+    "valid": 3
+   }
+  },
+  "max_loss_fraction": 0.05,
+  "min_valid": 3,
+  "needed_per_item": 3,
+  "planned_per_item": 3
+ },
+ "git": {
+  "commit": "7069558b504c2c6cef315eb71ac022196a253e2c",
+  "code_dir_dirty": false
+ },
+ "code_tree_sha256": "9fbe3182af30ed1f1899ea4cf7e94c4eddfc281ad547832aed200859d5800b4a",
+ "timing_constants": {
+  "hold_cycle_cap_per_ns": 8,
+  "hold_ns": 2000000,
+  "hold_valid_fraction": 0.5
+ },
+ "clock_policy": {
+  "mode": "observe only",
+  "note": "no clock, power limit or GPU setting is changed by this package; clocks, power, temperature and clock-event reasons are recorded by nvidia-smi queries at start and end and by NVML samples before and after every launch"
+ },
+ "regions": [
+  {
+   "alloc_seconds": 0.004115960095077753,
+   "bytes": 64424509440,
+   "fill_seconds": 0.0205438369885087,
+   "filled_by_device": 0,
+   "line_bytes": 128,
+   "lines": 503316480,
+   "route": "hbm",
+   "size_bytes": 64424509440
+  },
+  {
+   "alloc_seconds": 19.77635394502431,
+   "bytes": 64424509440,
+   "device_pointer_method": "cudaPointerGetAttributes.devicePointer",
+   "fill_seconds": 1.5279540340416133,
+   "filled_by_device": 0,
+   "host_numa": {
+    "basis": "the binding requested for this run and accepted: numactl --membind=1 set the memory policy before the program started, so before this buffer was allocated. This states the binding, not an observation of where the buffer's pages are; no page is counted",
+    "buffer": {
+     "bytes": 64424509440,
+     "start": "0x70d760000000"
+    },
+    "placement": "bound",
+    "reason": null,
+    "snapshots": {
+     "entry": 0,
+     "file": "host_numa_snapshots.json",
+     "label": "diagnostic only: two non-atomic snapshots, not evidence of the placement"
+    },
+    "target_node": 1
+   },
+   "host_pointer": "0x70d760000000",
+   "line_bytes": 128,
+   "lines": 503316480,
+   "pinned_bytes": 64424509440,
+   "route": "host",
+   "size_bytes": 64424509440
+  },
+  {
+   "alloc_seconds": 0.01570069370791316,
+   "bytes": 64424509440,
+   "fill_seconds": 0.0211581839248538,
+   "filled_by_device": 1,
+   "line_bytes": 128,
+   "lines": 503316480,
+   "peer_device": 1,
+   "peer_uuid": "gpu3",
+   "route": "peer",
+   "size_bytes": 64424509440
+  }
+ ],
+ "numa": {
+  "allowed_cpu_count": 32,
+  "allowed_cpus": "56-71,168-183",
+  "allowed_cpus_now": "56-71,168-183",
+  "mems_allowed_list": "0-1",
+  "mems_allowed_list_now": "0-1",
+  "mempolicy_now": "bind:1",
+  "numa_bound": true,
+  "target_node": 1,
+  "gpu_numa_node": 1,
+  "program_binds": true,
+  "binding_verified": true
+ },
+ "gpus": [
+  {
+   "canMapHostMemory": 1,
+   "clockRate": 1980000,
+   "device_index": 0,
+   "directManagedMemAccessFromHost": 0,
+   "l2CacheSize": 52428800,
+   "major": 9,
+   "maxThreadsPerMultiProcessor": 2048,
+   "mem_free_at_start": 84460830720,
+   "mem_total": 85017493504,
+   "memoryBusWidth": 5120,
+   "memoryClockRate": 2619000,
+   "minor": 0,
+   "multiProcessorCount": 132,
+   "name": "NVIDIA H100 80GB HBM3",
+   "pageableMemoryAccess": 0,
+   "pageableMemoryAccessUsesHostPageTables": 0,
+   "pciBusID": 157,
+   "pciDeviceID": 0,
+   "pciDomainID": 0,
+   "pci_bus_id": "gpu2",
+   "persistingL2CacheMaxSize": 32768000,
+   "regsPerMultiprocessor": 65536,
+   "sharedMemPerMultiprocessor": 233472,
+   "totalGlobalMem": 85017493504,
+   "unifiedAddressing": 1,
+   "uuid": "gpu2"
+  },
+  {
+   "canMapHostMemory": 1,
+   "clockRate": 1980000,
+   "device_index": 1,
+   "directManagedMemAccessFromHost": 0,
+   "l2CacheSize": 52428800,
+   "major": 9,
+   "maxThreadsPerMultiProcessor": 2048,
+   "mem_free_at_start": 84460830720,
+   "mem_total": 85017493504,
+   "memoryBusWidth": 5120,
+   "memoryClockRate": 2619000,
+   "minor": 0,
+   "multiProcessorCount": 132,
+   "name": "NVIDIA H100 80GB HBM3",
+   "pageableMemoryAccess": 0,
+   "pageableMemoryAccessUsesHostPageTables": 0,
+   "pciBusID": 195,
+   "pciDeviceID": 0,
+   "pciDomainID": 0,
+   "pci_bus_id": "gpu3",
+   "persistingL2CacheMaxSize": 32768000,
+   "regsPerMultiprocessor": 65536,
+   "sharedMemPerMultiprocessor": 233472,
+   "totalGlobalMem": 85017493504,
+   "unifiedAddressing": 1,
+   "uuid": "gpu3"
+  }
+ ],
+ "skipped": [],
+ "dropped_configs": [],
+ "versions": {
+  "cuda_driver": 13000,
+  "cuda_runtime": 12060,
+  "cupy": "13.3.0",
+  "numpy": "1.26.4",
+  "nvrtc": [
+   12,
+   6
+  ],
+  "pynvml": "present"
+ },
+ "gpu_labels": [
+  "gpu2",
+  "gpu3"
+ ],
+ "node": "gpu-server",
+ "host_cpu_count_os": 224
+}
